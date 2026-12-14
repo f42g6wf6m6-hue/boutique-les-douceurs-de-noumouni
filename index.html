@@ -1,0 +1,2729 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;fr&quot; class=&quot;scroll-smooth&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot; /&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+&lt;title&gt;M&amp;amp;M FRANCE SERVICES INTER — Univers Dissociés (Les Douceurs de
+Noumouni, Cartes NFC &amp;amp; Conciergerie)&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Application M&amp;M FRANCE SERVICES INTER (MMFI)
+: trois univers strictement séparés — Beurre de Karité Les Douceurs de Noumouni (détail,
+Fût 25 kg B2B &amp; Fût 190 kg Industriel HT), Cartes NFC Solutions Digitales et Conciergerie.&quot;
+/&gt;
+&lt;!-- Typographies éditoriales : Cormorant Garamond + Plus Jakarta Sans --&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot; /&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin /&gt;
+&lt;link
+href=&quot;https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,60
+0;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap&quot;
+rel=&quot;stylesheet&quot; /&gt;
+&lt;!-- Tailwind CSS via CDN --&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+creme: &#39;#FBF8F3&#39;,
+sable: &#39;#F3ECE0&#39;,
+sableFonce: &#39;#E5DAC7&#39;,
+brunProfond: &#39;#241711&#39;,
+brunMoyen: &#39;#5A4336&#39;,
+orMiel: &#39;#C58B2A&#39;,
+orClair: &#39;#E3B45C&#39;,
+vertOlive: &#39;#3F5E43&#39;,
+violetPrune: &#39;#4A2545&#39;,
+terracotta: &#39;#9E472A&#39;
+},
+fontFamily: {
+serif: [&#39;&quot;Cormorant Garamond&quot;&#39;, &#39;Georgia&#39;, &#39;serif&#39;],
+sans: [&#39;&quot;Plus Jakarta Sans&quot;&#39;, &#39;system-ui&#39;, &#39;-apple-system&#39;, &#39;sans-serif&#39;]
+},
+boxShadow: {
+editorial: &#39;0 18px 45px -18px rgba(36, 23, 17, 0.22)&#39;,
+card: &#39;0 10px 28px -12px rgba(36, 23, 17, 0.14)&#39;
+}
+}
+}
+
+};
+&lt;/script&gt;
+&lt;style&gt;
+/* Animations douces pour l&#39;emblème SVG et la mise en valeur éditoriale */
+@keyframes floatSlow {
+0%, 100% { transform: translateY(0px) rotate(0deg); }
+50% { transform: translateY(-5px) rotate(1.5deg); }
+}
+@keyframes pulseRing {
+0%, 100% { opacity: 0.45; transform: scale(0.98); }
+50% { opacity: 0.9; transform: scale(1.03); }
+}
+.animate-float-slow {
+animation: floatSlow 5.5s ease-in-out infinite;
+}
+.animate-pulse-ring {
+animation: pulseRing 4s ease-in-out infinite;
+transform-origin: center;
+}
+.glass-bar {
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;bg-creme text-brunProfond font-sans antialiased selection:bg-orMiel/25
+selection:text-brunProfond&quot;&gt;
+&lt;!-- Bandeau supérieur : identité M&amp;M FRANCE SERVICES INTER &amp; marchés Afrique/CI,
+Europe/France, Golfe &amp; International --&gt;
+&lt;div class=&quot;bg-brunProfond text-creme text-xs sm:text-sm py-2 px-4 border-b border-
+orMiel/35&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2&quot;&gt;
+&lt;div class=&quot;flex items-center gap-2&quot;&gt;
+&lt;span class=&quot;inline-block w-2 h-2 rounded-full bg-orClair&quot;&gt;&lt;/span&gt;
+&lt;span&gt;
+&lt;strong&gt;M&amp;amp;M FRANCE SERVICES INTER (MMFI)&lt;/strong&gt; • Prêt App Store
+&amp;amp; Google Play • Afrique / Côte d&#39;Ivoire (FCFA), Europe &amp;amp; France (€), Pays du
+Golfe &amp;amp; International ($)
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-sable/90 text-xs&quot;&gt;
+Trois univers strictement séparés : Les Douceurs de Noumouni • Cartes NFC •
+Conciergerie
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;!-- Barre supérieure avec logo animé et boutons d&#39;accès direct à chaque univers --&gt;
+&lt;header class=&quot;sticky top-0 z-40 bg-creme/95 glass-bar border-b border-sableFonce&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-auto min-h-[4.5rem] py-2.5 flex
+flex-wrap items-center justify-between gap-3&quot;&gt;
+&lt;!-- Logo animé SVG M&amp;M FRANCE SERVICES INTER --&gt;
+&lt;a href=&quot;#top-hub&quot; onclick=&quot;selectUniverse(&#39;all&#39;, false)&quot; class=&quot;flex items-center gap-3
+group focus:outline-none&quot;&gt;
+&lt;div class=&quot;relative w-11 h-11 flex items-center justify-center shrink-0&quot;&gt;
+&lt;svg viewBox=&quot;0 0 64 64&quot; class=&quot;w-11 h-11 animate-float-slow&quot; aria-hidden=&quot;true&quot;&gt;
+&lt;circle cx=&quot;32&quot; cy=&quot;32&quot; r=&quot;29&quot; fill=&quot;none&quot; stroke=&quot;#C58B2A&quot; stroke-width=&quot;1.5&quot;
+stroke-dasharray=&quot;4 3&quot; class=&quot;animate-pulse-ring&quot; /&gt;
+&lt;circle cx=&quot;32&quot; cy=&quot;32&quot; r=&quot;24&quot; fill=&quot;#241711&quot; stroke=&quot;#E3B45C&quot; stroke-width=&quot;1.2&quot;
+/&gt;
+&lt;path d=&quot;M32 14 C38 22, 41 27, 41 33 C41 38.5, 37 42.5, 32 42.5 C27 42.5, 23
+38.5, 23 33 C23 27, 26 22, 32 14 Z&quot; fill=&quot;#E3B45C&quot; opacity=&quot;0.92&quot; /&gt;
+&lt;text x=&quot;32&quot; y=&quot;54&quot; text-anchor=&quot;middle&quot; fill=&quot;#C58B2A&quot; font-size=&quot;7.5&quot; font-
+weight=&quot;700&quot; letter-spacing=&quot;1.2&quot;&gt;MMFI&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond leading-tight&quot;&gt;M&amp;amp;M
+FRANCE SERVICES INTER&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Badge MMFI • FCFA, € &amp;amp; $&lt;/div&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;!-- 3 Boutons dédiés d&#39;univers dans la barre supérieure --&gt;
+&lt;nav aria-label=&quot;Univers M&amp;M France Services Inter&quot; class=&quot;flex flex-wrap items-center
+gap-2&quot;&gt;
+&lt;button
+id=&quot;nav-btn-karite&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;karite&#39;, true)&quot;
+class=&quot;px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-vertOlive text-
+creme shadow-sm hover:opacity-95 transition cursor-pointer&quot;
+&gt;
+1. Les Douceurs de Noumouni
+&lt;/button&gt;
+&lt;button
+id=&quot;nav-btn-nfc&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;nfc&#39;, true)&quot;
+class=&quot;px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-violetPrune text-
+creme shadow-sm hover:opacity-95 transition cursor-pointer&quot;
+&gt;
+2. Cartes NFC
+
+&lt;/button&gt;
+&lt;button
+id=&quot;nav-btn-conciergerie&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;conciergerie&#39;, true)&quot;
+class=&quot;px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-orMiel text-
+brunProfond shadow-sm hover:opacity-95 transition cursor-pointer&quot;
+&gt;
+3. Conciergerie
+&lt;/button&gt;
+&lt;button
+id=&quot;nav-btn-all&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;all&#39;, false)&quot;
+class=&quot;px-3.5 py-2 rounded-xl text-xs font-semibold bg-sable text-brunProfond border
+border-sableFonce hover:bg-sableFonce transition cursor-pointer&quot;
+&gt;
+Tout afficher
+&lt;/button&gt;
+&lt;/nav&gt;
+&lt;!-- Boutons dédiés au panier / dossier de chaque univers --&gt;
+&lt;div class=&quot;flex flex-wrap items-center gap-2&quot;&gt;
+&lt;button
+id=&quot;btn-open-karite-cart&quot;
+type=&quot;button&quot;
+onclick=&quot;openUniverseDrawer(&#39;karite&#39;)&quot;
+class=&quot;px-3 py-2 rounded-xl bg-vertOlive/15 hover:bg-vertOlive/25 text-vertOlive
+border border-vertOlive/30 text-xs font-bold transition cursor-pointer&quot;
+&gt;
+Panier Karité (&lt;span id=&quot;count-karite-cart&quot;&gt;0&lt;/span&gt;)
+&lt;/button&gt;
+&lt;button
+id=&quot;btn-open-nfc-cart&quot;
+type=&quot;button&quot;
+onclick=&quot;openUniverseDrawer(&#39;nfc&#39;)&quot;
+class=&quot;px-3 py-2 rounded-xl bg-violetPrune/15 hover:bg-violetPrune/25 text-
+violetPrune border border-violetPrune/30 text-xs font-bold transition cursor-pointer&quot;
+&gt;
+Panier NFC (&lt;span id=&quot;count-nfc-cart&quot;&gt;0&lt;/span&gt;)
+&lt;/button&gt;
+&lt;button
+id=&quot;btn-open-conciergerie-drawer&quot;
+type=&quot;button&quot;
+onclick=&quot;openUniverseDrawer(&#39;conciergerie&#39;)&quot;
+class=&quot;px-3 py-2 rounded-xl bg-orMiel/20 hover:bg-orMiel/30 text-brunProfond border
+border-orMiel/40 text-xs font-bold transition cursor-pointer&quot;
+&gt;
+
+Dossier Conciergerie (&lt;span id=&quot;count-conciergerie-dossier&quot;&gt;0&lt;/span&gt;)
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;!-- Sélecteur de mode d&#39;affichage (Univers isolé ou 3 univers séparés) --&gt;
+&lt;section id=&quot;top-hub&quot; class=&quot;bg-sable/70 border-b border-sableFonce py-6&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+&lt;div class=&quot;flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;text-xs font-bold uppercase tracking-widest text-orMiel&quot;&gt;Architecture à 3
+univers strictement dissociés&lt;/span&gt;
+&lt;h1 class=&quot;font-serif font-bold text-2xl sm:text-3xl text-brunProfond mt-0.5&quot;&gt;
+Choisissez l&#39;univers de M&amp;amp;M FRANCE SERVICES INTER
+&lt;/h1&gt;
+&lt;/div&gt;
+&lt;div id=&quot;active-mode-badge&quot; class=&quot;inline-flex items-center gap-2 px-3.5 py-1.5
+rounded-full bg-white border border-sableFonce text-xs font-semibold text-brunProfond&quot;&gt;
+Mode actif : Les 3 univers sont affichés dans des blocs distincts
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 3 Cartes-boutons dédiées aux 3 univers --&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-3 gap-4&quot;&gt;
+&lt;button
+id=&quot;hub-btn-karite&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;karite&#39;, true)&quot;
+class=&quot;p-4 rounded-2xl bg-creme border border-sableFonce text-left shadow-card
+hover:shadow-editorial transition cursor-pointer&quot;
+&gt;
+&lt;div class=&quot;text-[11px] font-bold uppercase tracking-wider text-vertOlive&quot;&gt;Univers 01 •
+Karité • € HT • FCFA • $&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond mt-0.5&quot;&gt;Beurre de Karité —
+Les Douceurs de Noumouni&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Détail &amp;amp; Fûts B2B 25 kg / Industriel
+190 kg HT (Brut, Semi-Raffiné, Raffiné)&lt;/div&gt;
+&lt;/button&gt;
+&lt;button
+id=&quot;hub-btn-nfc&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;nfc&#39;, true)&quot;
+class=&quot;p-4 rounded-2xl bg-creme border border-sableFonce text-left shadow-card
+hover:shadow-editorial transition cursor-pointer&quot;
+&gt;
+
+&lt;div class=&quot;text-[11px] font-bold uppercase tracking-wider text-violetPrune&quot;&gt;Univers
+02 • Cartes NFC • € • FCFA • $&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond mt-0.5&quot;&gt;Solutions Digitales —
+Cartes NFC&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;PVC, Bois, Acier Argenté &amp;amp; Doré •
+Configurateur &amp;amp; Infos dédiées NFC&lt;/div&gt;
+&lt;/button&gt;
+&lt;button
+id=&quot;hub-btn-conciergerie&quot;
+type=&quot;button&quot;
+onclick=&quot;selectUniverse(&#39;conciergerie&#39;, true)&quot;
+class=&quot;p-4 rounded-2xl bg-creme border border-sableFonce text-left shadow-card
+hover:shadow-editorial transition cursor-pointer&quot;
+&gt;
+&lt;div class=&quot;text-[11px] font-bold uppercase tracking-wider text-orMiel&quot;&gt;Univers 03 •
+Conciergerie • FCFA • € • $&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond mt-0.5&quot;&gt;Conciergerie —
+M&amp;amp;M France Services Inter&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Afrique/CI : 15%/20%/25% • Europe/FR :
+15%/25%/30% • Golfe/Int : 18%/25%/35%&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;main class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 space-y-16&quot;&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;!-- UNIVERS 1 : BEURRE DE KARITÉ — LES DOUCEURS DE NOUMOUNI
+(STRICTEMENT ISOLÉ) --&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;section id=&quot;univers-karite&quot; aria-label=&quot;Univers Beurre de Karité Les Douceurs de
+Noumouni&quot; class=&quot;space-y-12&quot;&gt;
+&lt;div class=&quot;grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center&quot;&gt;
+&lt;!-- Colonne éditoriale Karité --&gt;
+&lt;div class=&quot;lg:col-span-7 space-y-5&quot;&gt;
+&lt;div class=&quot;inline-flex flex-wrap items-center gap-2&quot;&gt;
+&lt;span class=&quot;px-3 py-1 rounded-full bg-vertOlive/15 text-vertOlive text-xs font-bold
+uppercase tracking-wider&quot;&gt;
+Univers 01 • Beurre de Karité • € HT • FCFA • $
+&lt;/span&gt;
+&lt;span class=&quot;px-3 py-1 rounded-full bg-sable text-brunMoyen text-xs font-semibold
+border border-sableFonce&quot;&gt;
+
+Détail • Fût 25 kg (B2B) • Fût 190 kg (Industriel)
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;font-serif font-bold text-4xl sm:text-5xl lg:text-[3.4rem] text-brunProfond
+leading-[1.08]&quot;&gt;
+Les Douceurs de Noumouni
+&lt;/h2&gt;
+&lt;p class=&quot;font-serif italic text-xl sm:text-2xl text-orMiel font-semibold&quot;&gt;
+Terroirs de Korhogo (Poro) et d&#39;Odienné (Kabadougou)
+&lt;/p&gt;
+&lt;p class=&quot;text-sm sm:text-base text-brunMoyen leading-relaxed&quot;&gt;
+Espace exclusivement dédié au beurre de karité &lt;strong&gt;Les Douceurs de
+Noumouni&lt;/strong&gt; récolté et transformé dans le nord de la Côte d&#39;Ivoire pour la France,
+l&#39;Europe, l&#39;Afrique, les États-Unis, les Pays du Golfe et l&#39;international — en pots détail, en
+&lt;strong&gt;Fût 25 kg (B2B)&lt;/strong&gt; et en &lt;strong&gt;Fût 190 kg (Industriel)&lt;/strong&gt; déclinés
+en &lt;strong&gt;Brut&lt;/strong&gt;, &lt;strong&gt;Semi-Raffiné&lt;/strong&gt; et &lt;strong&gt;Raffiné&lt;/strong&gt;.
+Aucun lien ou mélange avec les cartes NFC ou la conciergerie locative.
+&lt;/p&gt;
+&lt;div class=&quot;flex flex-wrap items-center gap-3 pt-1&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;scrollToElement(&#39;formats-karite&#39;)&quot;
+class=&quot;px-5 py-3 rounded-xl bg-brunProfond hover:bg-brunMoyen text-creme text-
+sm font-semibold shadow-card transition cursor-pointer&quot;
+&gt;
+Découvrir les formats Karité
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;scrollToElement(&#39;gros-karite-futs&#39;)&quot;
+class=&quot;px-5 py-3 rounded-xl bg-orMiel hover:opacity-95 text-brunProfond text-sm
+font-bold shadow-card transition cursor-pointer&quot;
+&gt;
+Fûts 25 kg (B2B) &amp;amp; 190 kg (Industriel)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-origine&#39;)&quot;
+class=&quot;px-5 py-3 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond border
+border-sableFonce text-sm font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Karité
+&lt;/button&gt;
+&lt;button
+
+type=&quot;button&quot;
+onclick=&quot;openUniverseDrawer(&#39;karite&#39;)&quot;
+class=&quot;px-5 py-3 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-sm font-
+semibold transition cursor-pointer&quot;
+&gt;
+Ouvrir le panier Karité (&lt;span class=&quot;karite-count-inline&quot;&gt;0&lt;/span&gt;)
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;!-- 3 repères terroir &amp; qualité --&gt;
+&lt;div class=&quot;grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-3&quot;&gt;
+&lt;div class=&quot;p-4 rounded-2xl bg-white border border-sableFonce shadow-card&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase tracking-wider text-vertOlive&quot;&gt;Korhogo
+&amp;amp; Odienné&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond mt-0.5&quot;&gt;Savanes du
+Nord&lt;/div&gt;
+&lt;p class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Récolte raisonnée des noix de karité dans
+les régions du Poro et du Kabadougou.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 rounded-2xl bg-white border border-sableFonce shadow-card&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase tracking-wider text-orMiel&quot;&gt;B2B &amp;amp;
+Industriel&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond mt-0.5&quot;&gt;Fûts 25 kg &amp;amp;
+190 kg HT&lt;/div&gt;
+&lt;p class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Fûts professionnels 25 kg (B2B) et fûts
+industriels 190 kg en Brut, Semi-Raffiné et Raffiné.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 rounded-2xl bg-white border border-sableFonce shadow-card&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase tracking-wider text-terracotta&quot;&gt;Traçabilité
+&amp;amp; pureté&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-lg text-brunProfond mt-0.5&quot;&gt;Qualité
+contrôlée&lt;/div&gt;
+&lt;p class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Approvisionnement structuré pour ateliers,
+marques cosmétiques et industriels.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Colonne visuelle : Écrin artisanal Les Douceurs de Noumouni --&gt;
+&lt;div class=&quot;lg:col-span-5&quot;&gt;
+&lt;div class=&quot;rounded-3xl bg-brunProfond text-creme p-6 sm:p-8 shadow-editorial
+border border-orMiel/30 relative overflow-hidden&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2 mb-5&quot;&gt;
+&lt;span class=&quot;px-3 py-1 rounded-full bg-orMiel/20 text-orClair text-xs font-
+semibold&quot;&gt;
+Détail • Fût 25 kg (B2B) • Fût 190 kg (Industriel)
+&lt;/span&gt;
+&lt;span class=&quot;text-xs text-sable/80&quot;&gt;Nord Côte d&#39;Ivoire&lt;/span&gt;
+
+&lt;/div&gt;
+&lt;!-- Illustration vectorielle d&#39;un pot de beurre de karité doré --&gt;
+&lt;div class=&quot;my-4 flex flex-col items-center justify-center py-6 px-4 rounded-2xl bg-
+gradient-to-b from-[#3A251B] to-[#1D120D] border border-orMiel/25&quot;&gt;
+&lt;svg viewBox=&quot;0 0 220 150&quot; class=&quot;w-48 h-32 animate-float-slow&quot; aria-label=&quot;Pot
+de beurre de karité Les Douceurs de Noumouni&quot;&gt;
+&lt;ellipse cx=&quot;110&quot; cy=&quot;134&quot; rx=&quot;74&quot; ry=&quot;10&quot; fill=&quot;#000000&quot; opacity=&quot;0.45&quot; /&gt;
+&lt;rect x=&quot;44&quot; y=&quot;54&quot; width=&quot;132&quot; height=&quot;74&quot; rx=&quot;18&quot; fill=&quot;#E3B45C&quot;
+stroke=&quot;#C58B2A&quot; stroke-width=&quot;2.5&quot; /&gt;
+&lt;path d=&quot;M46 72 Q110 86 174 72 L174 112 Q110 124 46 112 Z&quot; fill=&quot;#F3D08A&quot;
+opacity=&quot;0.65&quot; /&gt;
+&lt;rect x=&quot;38&quot; y=&quot;36&quot; width=&quot;144&quot; height=&quot;24&quot; rx=&quot;10&quot; fill=&quot;#241711&quot;
+stroke=&quot;#E3B45C&quot; stroke-width=&quot;2&quot; /&gt;
+&lt;rect x=&quot;58&quot; y=&quot;76&quot; width=&quot;104&quot; height=&quot;34&quot; rx=&quot;8&quot; fill=&quot;#241711&quot; opacity=&quot;0.88&quot;
+/&gt;
+&lt;text x=&quot;110&quot; y=&quot;91&quot; text-anchor=&quot;middle&quot; fill=&quot;#E3B45C&quot; font-size=&quot;8.8&quot; font-
+weight=&quot;700&quot;&gt;LES DOUCEURS&lt;/text&gt;
+&lt;text x=&quot;110&quot; y=&quot;103&quot; text-anchor=&quot;middle&quot; fill=&quot;#FBF8F3&quot; font-size=&quot;8.5&quot; font-
+style=&quot;italic&quot;&gt;de Noumouni&lt;/text&gt;
+&lt;/svg&gt;
+&lt;div class=&quot;mt-3 text-center&quot;&gt;
+&lt;div class=&quot;font-serif font-bold text-xl text-orClair&quot;&gt;Les Douceurs de Noumouni —
+Détail, 25 kg &amp;amp; 190 kg&lt;/div&gt;
+&lt;div class=&quot;text-xs text-sable/85 mt-0.5&quot;&gt;Brut • Semi-Raffiné • Raffiné&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-2 gap-3 pt-2 text-xs&quot;&gt;
+&lt;div class=&quot;p-3 rounded-xl bg-white/5 border border-white/10&quot;&gt;
+&lt;div class=&quot;text-orClair font-semibold&quot;&gt;Conditionnements&lt;/div&gt;
+&lt;div class=&quot;text-creme font-bold text-sm mt-0.5&quot;&gt;100g–1kg • Fût 25kg • Fût
+190kg&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-3 rounded-xl bg-white/5 border border-white/10&quot;&gt;
+&lt;div class=&quot;text-orClair font-semibold&quot;&gt;Zones desservies&lt;/div&gt;
+&lt;div class=&quot;text-creme font-bold text-sm mt-0.5&quot;&gt;CI • FR • EU • USA • Golfe&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Galerie ordonnée de la fabrication artisanale (01 à 04) --&gt;
+&lt;div id=&quot;fabrication-karite&quot; class=&quot;space-y-5&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-end justify-between gap-3&quot;&gt;
+&lt;div&gt;
+
+&lt;span class=&quot;text-xs font-bold uppercase tracking-widest text-vertOlive&quot;&gt;Savoir-faire
+traditionnel • Étapes ordonnées&lt;/span&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl sm:text-3xl text-brunProfond mt-0.5&quot;&gt;
+Fabrication artisanale du beurre de karité (01 à 04)
+&lt;/h3&gt;
+&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-fabrication&#39;)&quot;
+class=&quot;px-4 py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-xs
+font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Fabrication
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5&quot;&gt;
+&lt;!-- Étape 01 --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card
+overflow-hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-36 bg-gradient-to-br from-vertOlive/20 via-sable to-orClair/25 p-4 flex
+flex-col justify-between border-b border-sableFonce&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-1 rounded-lg bg-brunProfond text-orClair font-serif font-
+bold text-sm&quot;&gt;01&lt;/span&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider text-
+vertOlive&quot;&gt;Étape 01 / 04&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;Récolte &amp;amp; sélection
+des noix&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 space-y-2&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Ramassage des fruits tombés à maturité dans les parcs à karité de Korhogo et
+d&#39;Odienné, puis tri rigoureux des amandes saines.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;px-4 pb-4&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-etape-01&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • 01
+&lt;/button&gt;
+
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Étape 02 --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card
+overflow-hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-36 bg-gradient-to-br from-orMiel/20 via-sable to-terracotta/15 p-4 flex
+flex-col justify-between border-b border-sableFonce&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-1 rounded-lg bg-brunProfond text-orClair font-serif font-
+bold text-sm&quot;&gt;02&lt;/span&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider text-orMiel&quot;&gt;Étape
+02 / 04&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;Concassage &amp;amp;
+torréfaction douce&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 space-y-2&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Concassage des coques, séchage et torréfaction maîtrisée afin de libérer les
+arômes naturels sans altérer la richesse nutritionnelle.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;px-4 pb-4&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-etape-02&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • 02
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Étape 03 --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card
+overflow-hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-36 bg-gradient-to-br from-orClair/30 via-sable to-vertOlive/15 p-4 flex
+flex-col justify-between border-b border-sableFonce&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-1 rounded-lg bg-brunProfond text-orClair font-serif font-
+bold text-sm&quot;&gt;03&lt;/span&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider text-
+brunMoyen&quot;&gt;Étape 03 / 04&lt;/span&gt;
+
+&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;Mouture &amp;amp; barattage
+manuel&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 space-y-2&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Transformation en pâte fine puis barattage patient avec de l&#39;eau claire pour
+séparer l&#39;émulsion crémeuse de beurre de karité.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;px-4 pb-4&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-etape-03&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • 03
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Étape 04 --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card
+overflow-hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-36 bg-gradient-to-br from-brunProfond/15 via-sable to-orMiel/25 p-4
+flex flex-col justify-between border-b border-sableFonce&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-1 rounded-lg bg-brunProfond text-orClair font-serif font-
+bold text-sm&quot;&gt;04&lt;/span&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider text-
+terracotta&quot;&gt;Étape 04 / 04&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;Cuisson, décantation
+&amp;amp; conditionnement&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 space-y-2&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Purification douce, décantation naturelle et mise en pot ou en fût (25 kg B2B /
+190 kg Industriel) pour une conservation optimale.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;px-4 pb-4&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+
+onclick=&quot;openDedicatedInfo(&#39;karite-etape-04&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • 04
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Formats &amp; conditionnements Beurre de Karité (Détail) --&gt;
+&lt;div id=&quot;formats-karite&quot; class=&quot;space-y-5&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-end justify-between gap-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;text-xs font-bold uppercase tracking-widest text-orMiel&quot;&gt;Catalogue
+exclusif Karité • Les Douceurs de Noumouni&lt;/span&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl sm:text-3xl text-brunProfond mt-0.5&quot;&gt;
+Formats &amp;amp; conditionnements disponibles (Détail)
+&lt;/h3&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;
+Prix de base en € avec conversion indicative en FCFA et $
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5&quot;&gt;
+&lt;!-- Format 100g --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card p-5 flex
+flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-2&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-vertOlive/15 text-vertOlive text-xs font-
+bold&quot;&gt;Format Nomade&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;100 g&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Pot Karité 100 g&lt;/h4&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen&quot;&gt;
+Idéal pour le sac, les voyages, les lèvres, les mains et la découverte du beurre de
+karité brut Les Douceurs de Noumouni.
+&lt;/p&gt;
+&lt;div class=&quot;pt-2&quot;&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;9,90 €&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;~6 494 FCFA • ~$10.74&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;karite-100g&#39;, &#39;Pot Karité 100 g — Les Douceurs de
+Noumouni&#39;, 9.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-100g&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Format 250g --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border-2 border-orMiel shadow-editorial p-5 flex
+flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-2&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-orMiel/20 text-brunProfond text-xs
+font-bold&quot;&gt;Le plus choisi&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;250 g&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Pot Karité 250 g&lt;/h4&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen&quot;&gt;
+Le format quotidien équilibré pour le soin du corps, des cheveux texturés et des
+zones sèches de toute la famille.
+&lt;/p&gt;
+&lt;div class=&quot;pt-2&quot;&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;18,90 €&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;~12 398 FCFA • ~$20.51&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;karite-250g&#39;, &#39;Pot Karité 250 g — Les Douceurs de
+Noumouni&#39;, 18.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-brunProfond hover:bg-brunMoyen text-creme
+text-xs font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité
+&lt;/button&gt;
+
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-250g&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Format 500g --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card p-5 flex
+flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-2&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-sable text-brunProfond text-xs font-
+bold&quot;&gt;Format Familial&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;500 g&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Pot Karité 500 g&lt;/h4&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen&quot;&gt;
+Conçu pour un usage familial régulier ou les formulations artisanales nécessitant
+un volume généreux.
+&lt;/p&gt;
+&lt;div class=&quot;pt-2&quot;&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;32,90 €&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;~21 581 FCFA • ~$35.70&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;karite-500g&#39;, &#39;Pot Karité 500 g — Les Douceurs de
+Noumouni&#39;, 32.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-500g&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Format 1kg --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card p-5 flex
+flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-2&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-terracotta/15 text-terracotta text-xs
+font-bold&quot;&gt;Atelier &amp;amp; Export&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;1 kg&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Seau / Pot Karité 1
+kg&lt;/h4&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen&quot;&gt;
+Format atelier, instituts, salons ou commandes internationales en Côte d&#39;Ivoire,
+France, Europe, USA et Golfe.
+&lt;/p&gt;
+&lt;div class=&quot;pt-2&quot;&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;58,00 €&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;~38 046 FCFA • ~$62.93&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;karite-1kg&#39;, &#39;Pot Karité 1 kg — Les Douceurs de
+Noumouni&#39;, 58.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-1kg&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Formats B2B (Fût 25 kg) &amp; Industriel (Fût 190 kg) HT --&gt;
+
+&lt;div id=&quot;gros-karite-futs&quot; class=&quot;rounded-3xl bg-white border border-sableFonce
+shadow-editorial p-6 sm:p-8 space-y-8&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-end justify-between gap-4 border-b border-sableFonce
+pb-5&quot;&gt;
+&lt;div class=&quot;space-y-1 max-w-3xl&quot;&gt;
+&lt;span class=&quot;px-3 py-1 rounded-full bg-orMiel/20 text-brunProfond text-xs font-bold
+uppercase tracking-wider&quot;&gt;
+Offre Professionnelle &amp;amp; Industrielle • Fût 25 kg (B2B) &amp;amp; Fût 190 kg
+(Industriel) HT
+&lt;/span&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl sm:text-3xl text-brunProfond pt-1&quot;&gt;
+Fût 25 kg (B2B) &amp;amp; Fût 190 kg (Industriel) HT — Brut, Semi-Raffiné &amp;amp;
+Raffiné
+&lt;/h3&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Tarifs HT dédiés aux professionnels B2B (&lt;strong&gt;Fût 25 kg&lt;/strong&gt; :
+&lt;strong&gt;275 € HT&lt;/strong&gt; Brut • &lt;strong&gt;255 € HT&lt;/strong&gt; Semi-Raffiné • &lt;strong&gt;235 €
+HT&lt;/strong&gt; Raffiné) et aux industriels (&lt;strong&gt;Fût 190 kg&lt;/strong&gt; : &lt;strong&gt;1 710 €
+HT&lt;/strong&gt; Brut • &lt;strong&gt;1 590 € HT&lt;/strong&gt; Semi-Raffiné • &lt;strong&gt;1 480 €
+HT&lt;/strong&gt; Raffiné), avec conversion indicative en &lt;strong&gt;$&lt;/strong&gt; et
+&lt;strong&gt;FCFA&lt;/strong&gt; et intégration directe au panier Karité.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;karite-futs-overview&#39;)&quot;
+class=&quot;px-4 py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-xs
+font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Fûts 25 kg &amp;amp; 190 kg
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;!-- Bloc 1 : Fût 25 kg (B2B) --&gt;
+&lt;div class=&quot;space-y-4&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-center justify-between gap-2&quot;&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;
+Fût 25 kg (B2B) — 275 € HT (Brut) · 255 € HT (Semi-Raffiné) · 235 € HT (Raffiné)
+&lt;/h4&gt;
+&lt;span class=&quot;text-xs font-semibold text-vertOlive&quot;&gt;Format B2B • 25 kg HT&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 lg:grid-cols-3 gap-6&quot;&gt;
+&lt;!-- Fût 25 kg Brut : 275 € HT --&gt;
+&lt;article class=&quot;rounded-2xl bg-creme border border-vertOlive/40 shadow-card p-6
+flex flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-vertOlive/15 text-vertOlive text-xs
+font-bold&quot;&gt;Fût 25 kg (B2B)&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;Brut&lt;/span&gt;
+&lt;/div&gt;
+&lt;h5 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Fût 25 kg (B2B) —
+Brut&lt;/h5&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Beurre de karité brut en fût professionnel B2B de 25 kg, idéal pour savonneries,
+ateliers de formulation et marques naturelles.
+&lt;/p&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Tarif B2B&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;275 € HT&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$298.38 • ~180 388
+FCFA&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;fut-25kg-brut&#39;, &#39;Fût 25 kg (B2B) — Brut — Les
+Douceurs de Noumouni (275 € HT)&#39;, 275.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité (275 € HT)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;fut-25kg-brut&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-white hover:bg-sable text-brunProfond border
+border-sableFonce text-xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • Fût 25 kg Brut
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Fût 25 kg Semi-Raffiné : 255 € HT --&gt;
+&lt;article class=&quot;rounded-2xl bg-creme border border-orMiel/50 shadow-card p-6 flex
+flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-orMiel/20 text-brunProfond text-xs
+font-bold&quot;&gt;Fût 25 kg (B2B)&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;Semi-Raffiné&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;h5 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Fût 25 kg (B2B) — Semi-
+Raffiné&lt;/h5&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Fût B2B de 25 kg semi-raffiné offrant régularité de texture et polyvalence pour
+soins corporels, capillaires et émulsions.
+&lt;/p&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Tarif B2B&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;255 € HT&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$276.68 • ~167 269
+FCFA&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;fut-25kg-semi&#39;, &#39;Fût 25 kg (B2B) — Semi-Raffiné —
+Les Douceurs de Noumouni (255 € HT)&#39;, 255.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-brunProfond hover:bg-brunMoyen text-creme
+text-xs font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité (255 € HT)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;fut-25kg-semi&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-white hover:bg-sable text-brunProfond border
+border-sableFonce text-xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • Fût 25 kg Semi-Raffiné
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Fût 25 kg Raffiné : 235 € HT --&gt;
+&lt;article class=&quot;rounded-2xl bg-creme border border-sableFonce shadow-card p-6
+flex flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-sable text-brunProfond text-xs font-
+bold&quot;&gt;Fût 25 kg (B2B)&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;Raffiné&lt;/span&gt;
+&lt;/div&gt;
+&lt;h5 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Fût 25 kg (B2B) —
+Raffiné&lt;/h5&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Fût B2B de 25 kg raffiné à profil neutre, adapté aux bases cosmétiques,
+laboratoires et préparations sur mesure.
+
+&lt;/p&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Tarif B2B&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;235 € HT&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$254.98 • ~154 150
+FCFA&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;fut-25kg-raffine&#39;, &#39;Fût 25 kg (B2B) — Raffiné — Les
+Douceurs de Noumouni (235 € HT)&#39;, 235.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité (235 € HT)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;fut-25kg-raffine&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-white hover:bg-sable text-brunProfond border
+border-sableFonce text-xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • Fût 25 kg Raffiné
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Bloc 2 : Fût 190 kg (Industriel) --&gt;
+&lt;div class=&quot;space-y-4 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-center justify-between gap-2&quot;&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;
+Fût 190 kg (Industriel) — 1 710 € HT (Brut) · 1 590 € HT (Semi-Raffiné) · 1 480 €
+HT (Raffiné)
+&lt;/h4&gt;
+&lt;span class=&quot;text-xs font-semibold text-terracotta&quot;&gt;Format Industriel • 190 kg
+HT&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 lg:grid-cols-3 gap-6&quot;&gt;
+&lt;!-- Fût 190 kg Brut : 1 710 € HT --&gt;
+&lt;article class=&quot;rounded-2xl bg-creme border border-vertOlive/40 shadow-card p-6
+flex flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-brunProfond text-orClair text-xs font-
+bold&quot;&gt;Fût 190 kg (Industriel)&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;Brut&lt;/span&gt;
+&lt;/div&gt;
+&lt;h5 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Fût 190 kg (Industriel) —
+Brut&lt;/h5&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Grand conditionnement industriel de 190 kg en beurre de karité brut pour
+production continue, usines et négoce international.
+&lt;/p&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Tarif Industriel&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;1 710 € HT&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$1 855.35 • ~1 121
+686 FCFA&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;fut-190kg-brut&#39;, &#39;Fût 190 kg (Industriel) — Brut — Les
+Douceurs de Noumouni (1 710 € HT)&#39;, 1710.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité (1 710 € HT)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;fut-190kg-brut&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-white hover:bg-sable text-brunProfond border
+border-sableFonce text-xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • Fût 190 kg Brut
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Fût 190 kg Semi-Raffiné : 1 590 € HT --&gt;
+&lt;article class=&quot;rounded-2xl bg-creme border border-orMiel/50 shadow-card p-6 flex
+flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-brunProfond text-orClair text-xs font-
+bold&quot;&gt;Fût 190 kg (Industriel)&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;Semi-Raffiné&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;h5 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Fût 190 kg (Industriel) —
+Semi-Raffiné&lt;/h5&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Conditionnement industriel de 190 kg semi-raffiné pour chaînes de fabrication
+cosmétique et volumes réguliers.
+&lt;/p&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Tarif Industriel&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;1 590 € HT&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$1 725.15 • ~1 042
+972 FCFA&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;fut-190kg-semi&#39;, &#39;Fût 190 kg (Industriel) — Semi-
+Raffiné — Les Douceurs de Noumouni (1 590 € HT)&#39;, 1590.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-brunProfond hover:bg-brunMoyen text-creme
+text-xs font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité (1 590 € HT)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;fut-190kg-semi&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-white hover:bg-sable text-brunProfond border
+border-sableFonce text-xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • Fût 190 kg Semi-Raffiné
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Fût 190 kg Raffiné : 1 480 € HT --&gt;
+&lt;article class=&quot;rounded-2xl bg-creme border border-sableFonce shadow-card p-6
+flex flex-col justify-between space-y-4&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+&lt;span class=&quot;px-2.5 py-0.5 rounded-full bg-brunProfond text-orClair text-xs font-
+bold&quot;&gt;Fût 190 kg (Industriel)&lt;/span&gt;
+&lt;span class=&quot;text-xs font-semibold text-brunMoyen&quot;&gt;Raffiné&lt;/span&gt;
+&lt;/div&gt;
+&lt;h5 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Fût 190 kg (Industriel) —
+Raffiné&lt;/h5&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Conditionnement industriel de 190 kg raffiné à haute neutralité pour grandes
+séries, formulations techniques et export.
+
+&lt;/p&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Tarif Industriel&lt;/div&gt;
+&lt;div class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;1 480 € HT&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$1 605.80 • ~970 816
+FCFA&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-2 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addKariteToCart(&#39;fut-190kg-raffine&#39;, &#39;Fût 190 kg (Industriel) — Raffiné —
+Les Douceurs de Noumouni (1 480 € HT)&#39;, 1480.00)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-vertOlive hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Ajouter au panier Karité (1 480 € HT)
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;fut-190kg-raffine&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-white hover:bg-sable text-brunProfond border
+border-sableFonce text-xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées • Fût 190 kg Raffiné
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;!-- Séparateur net entre Univers 1 et Univers 2 --&gt;
+&lt;hr class=&quot;border-sableFonce&quot; /&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;!-- UNIVERS 2 : SOLUTIONS DIGITALES — CARTES NFC (STRICTEMENT ISOLÉ) --
+&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;section id=&quot;univers-nfc&quot; aria-label=&quot;Univers Cartes NFC Solutions Digitales MMFI&quot;
+class=&quot;space-y-10&quot;&gt;
+&lt;div class=&quot;rounded-2xl bg-white border border-sableFonce shadow-editorial p-6 sm:p-8
+lg:p-10&quot;&gt;
+
+&lt;div class=&quot;flex flex-col lg:flex-row lg:items-center justify-between gap-6&quot;&gt;
+&lt;div class=&quot;space-y-3 max-w-3xl&quot;&gt;
+&lt;span class=&quot;px-3 py-1 rounded-full bg-violetPrune text-creme text-xs font-bold
+uppercase tracking-wider&quot;&gt;
+Univers 02 • Solutions Digitales by M&amp;amp;M France Services Inter (MMFI) •
+France, Europe, Afrique, USA &amp;amp; Golfe
+&lt;/span&gt;
+&lt;h2 class=&quot;font-serif font-bold text-3xl sm:text-4xl text-brunProfond&quot;&gt;
+Fiches Produits Cartes NFC — M&amp;amp;M France Services Inter
+&lt;/h2&gt;
+&lt;p class=&quot;text-sm sm:text-base text-brunMoyen leading-relaxed&quot;&gt;
+Gamme dédiée exclusivement aux cartes de visite et supports connectés NFC en
+&lt;strong&gt;France&lt;/strong&gt;, en &lt;strong&gt;Europe&lt;/strong&gt;, en &lt;strong&gt;Afrique / Côte
+d&#39;Ivoire&lt;/strong&gt;, aux &lt;strong&gt;États-Unis&lt;/strong&gt;, dans les &lt;strong&gt;Pays du
+Golfe&lt;/strong&gt; ($) et à l&#39;international. Aucun lien ou mélange avec le beurre de karité ou la
+conciergerie locative.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex flex-wrap items-center gap-3 shrink-0&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;nfc-presentation&#39;)&quot;
+class=&quot;px-4 py-2.5 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs sm:text-sm font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées NFC
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openUniverseDrawer(&#39;nfc&#39;)&quot;
+class=&quot;px-4 py-2.5 rounded-xl bg-violetPrune hover:opacity-95 text-creme text-xs
+sm:text-sm font-semibold transition cursor-pointer&quot;
+&gt;
+Panier NFC (&lt;span class=&quot;nfc-count-inline&quot;&gt;0&lt;/span&gt;)
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 4 cartes NFC --&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6&quot;&gt;
+&lt;!-- NFC 1 : PVC --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card overflow-
+hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-44 bg-gradient-to-br from-[#2B2D42] via-[#3A3E5C] to-[#1D1E2C] p-5
+flex flex-col justify-between text-white relative&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5
+rounded-full bg-white/15&quot;&gt;
+PVC • M&amp;amp;M France Services Inter
+&lt;/span&gt;
+&lt;span class=&quot;text-xs font-mono opacity-80&quot;&gt;NFC&lt;/span&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl&quot;&gt;Carte NFC PVC&lt;/div&gt;
+&lt;div class=&quot;text-xs text-white/80&quot;&gt;Légère • Polyvalente • Tarif accessible&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-5 space-y-3&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Carte de visite connectée en PVC haute résistance avec puce NFC intégrée pour
+partager votre profil, site web, WhatsApp ou fiche contact d&#39;un simple geste.
+&lt;/p&gt;
+&lt;div class=&quot;flex flex-wrap gap-1.5&quot;&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Puce NFC universelle&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Impression recto/verso&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Lien modifiable&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 bg-creme border-t border-sableFonce space-y-2.5&quot;&gt;
+&lt;div class=&quot;flex items-baseline justify-between&quot;&gt;
+&lt;span class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Prix conseillé&lt;/span&gt;
+&lt;span class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;À partir de 29,90
+€&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$32.44 • ~19 613
+FCFA&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addNfcToCart(&#39;nfc-pvc&#39;, &#39;Carte NFC PVC Professionnelle&#39;, 29.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-violetPrune hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Commander la Carte NFC PVC
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;nfc-pvc&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- NFC 2 : Bois --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card overflow-
+hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-44 bg-gradient-to-br from-[#6B4423] via-[#8C5828] to-[#4A2E16] p-5
+flex flex-col justify-between text-creme relative&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5
+rounded-full bg-black/25&quot;&gt;
+Bois • M&amp;amp;M France Services Inter
+&lt;/span&gt;
+&lt;span class=&quot;text-xs font-mono opacity-85&quot;&gt;NFC&lt;/span&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl&quot;&gt;Carte NFC Bois&lt;/div&gt;
+&lt;div class=&quot;text-xs text-creme/85&quot;&gt;Chaleureuse • Éco-conçue • Gravure
+laser&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-5 space-y-3&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Carte connectée en bois naturel au toucher authentique, idéale pour les créateurs,
+artisans, consultants et marques engagées.
+&lt;/p&gt;
+&lt;div class=&quot;flex flex-wrap gap-1.5&quot;&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Essence de bois sélectionnée&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Gravure de précision&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;QR Code de secours&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 bg-creme border-t border-sableFonce space-y-2.5&quot;&gt;
+&lt;div class=&quot;flex items-baseline justify-between&quot;&gt;
+&lt;span class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Prix conseillé&lt;/span&gt;
+&lt;span class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;À partir de 59,90
+€&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$64.99 • ~39 292
+FCFA&lt;/div&gt;
+&lt;button
+
+type=&quot;button&quot;
+onclick=&quot;addNfcToCart(&#39;nfc-wood&#39;, &#39;Carte NFC Bois Naturel Premium&#39;, 59.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-violetPrune hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Commander la Carte NFC Bois
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;nfc-wood&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- NFC 3 : Acier Inoxydable Argenté --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card overflow-
+hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-44 bg-gradient-to-br from-[#4A5568] via-[#718096] to-[#2D3748] p-5
+flex flex-col justify-between text-white relative&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5
+rounded-full bg-black/25&quot;&gt;
+Métal Argenté • M&amp;amp;M France Services Inter
+&lt;/span&gt;
+&lt;span class=&quot;text-xs font-mono opacity-85&quot;&gt;NFC&lt;/span&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl&quot;&gt;Carte NFC Acier Argenté&lt;/div&gt;
+&lt;div class=&quot;text-xs text-white/85&quot;&gt;Métallique • Élégante • Haute durabilité&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-5 space-y-3&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Carte en acier inoxydable finition argentée brossée alliant présence en main,
+finesse et connectivité instantanée sans contact.
+&lt;/p&gt;
+&lt;div class=&quot;flex flex-wrap gap-1.5&quot;&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Acier inoxydable argenté&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Finition haut de gamme&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Partage instantané&lt;/span&gt;
+
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 bg-creme border-t border-sableFonce space-y-2.5&quot;&gt;
+&lt;div class=&quot;flex items-baseline justify-between&quot;&gt;
+&lt;span class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Prix conseillé&lt;/span&gt;
+&lt;span class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;À partir de 79,90
+€&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$86.69 • ~52 411
+FCFA&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addNfcToCart(&#39;nfc-silver&#39;, &#39;Carte NFC Acier Inoxydable Argenté&#39;, 79.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-violetPrune hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Commander la Carte NFC Argentée
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;nfc-silver&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- NFC 4 : Acier Inoxydable Doré --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card overflow-
+hidden flex flex-col justify-between&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;h-44 bg-gradient-to-br from-[#7C5818] via-[#C58B2A] to-[#4A3209] p-5
+flex flex-col justify-between text-creme relative&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between&quot;&gt;
+&lt;span class=&quot;text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5
+rounded-full bg-black/25&quot;&gt;
+Métal Doré • M&amp;amp;M France Services Inter
+&lt;/span&gt;
+&lt;span class=&quot;text-xs font-mono opacity-85&quot;&gt;NFC&lt;/span&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;font-serif font-bold text-xl&quot;&gt;Carte NFC Acier Doré&lt;/div&gt;
+&lt;div class=&quot;text-xs text-creme/90&quot;&gt;Prestige • Éclat doré • Direction &amp;amp;
+VIP&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&quot;p-5 space-y-3&quot;&gt;
+&lt;p class=&quot;text-xs sm:text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Notre carte signature en acier inoxydable finition dorée conçue pour marquer
+durablement lors de vos rendez-vous d&#39;affaires et événements VIP.
+&lt;/p&gt;
+&lt;div class=&quot;flex flex-wrap gap-1.5&quot;&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Finition dorée prestige&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Profil digital complet&lt;/span&gt;
+&lt;span class=&quot;px-2 py-0.5 rounded-md bg-sable text-brunProfond text-[11px] font-
+medium&quot;&gt;Édition dirigeant&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-4 bg-creme border-t border-sableFonce space-y-2.5&quot;&gt;
+&lt;div class=&quot;flex items-baseline justify-between&quot;&gt;
+&lt;span class=&quot;text-xs font-bold uppercase text-brunMoyen&quot;&gt;Prix conseillé&lt;/span&gt;
+&lt;span class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;À partir de 89,90
+€&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;Équivalent indicatif : ~$97.54 • ~58 971
+FCFA&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;addNfcToCart(&#39;nfc-gold&#39;, &#39;Carte NFC Acier Inoxydable Doré&#39;, 89.90)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-violetPrune hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Commander la Carte NFC Dorée
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;nfc-gold&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;!-- Séparateur net entre Univers 2 et Univers 3 --&gt;
+&lt;hr class=&quot;border-sableFonce&quot; /&gt;
+
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;!-- UNIVERS 3 : CONCIERGERIE — M&amp;M FRANCE SERVICES INTER
+(STRICTEMENT ISOLÉ) --&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;section id=&quot;univers-conciergerie&quot; aria-label=&quot;Univers Conciergerie M&amp;M France Services
+Inter&quot; class=&quot;space-y-10&quot;&gt;
+&lt;!-- En-tête Conciergerie --&gt;
+&lt;div class=&quot;rounded-2xl bg-white border border-sableFonce shadow-editorial p-6 sm:p-8
+lg:p-10 space-y-5&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-center justify-between gap-3&quot;&gt;
+&lt;div class=&quot;space-y-1&quot;&gt;
+&lt;span class=&quot;text-xs font-bold uppercase tracking-widest text-orMiel&quot;&gt;
+Univers 03 • M&amp;amp;M FRANCE SERVICES INTER • Afrique / Côte d&#39;Ivoire
+(FCFA), Europe &amp;amp; France (€), Pays du Golfe &amp;amp; International ($)
+&lt;/span&gt;
+&lt;h2 class=&quot;font-serif font-bold text-3xl sm:text-4xl text-brunProfond&quot;&gt;
+Conciergerie — M&amp;amp;M France Services Inter
+&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex flex-wrap items-center gap-2&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-presentation&#39;)&quot;
+class=&quot;px-4 py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-xs
+font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Conciergerie
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openUniverseDrawer(&#39;conciergerie&#39;)&quot;
+class=&quot;px-4 py-2 rounded-xl bg-orMiel hover:opacity-95 text-brunProfond text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Dossier Conciergerie (&lt;span class=&quot;conciergerie-count-inline&quot;&gt;0&lt;/span&gt;)
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl sm:text-3xl text-brunProfond&quot;&gt;
+Confiez-nous votre logement, profitez de vos revenus en toute sérénité
+&lt;/h3&gt;
+
+&lt;div class=&quot;space-y-3 text-sm sm:text-base text-brunMoyen leading-relaxed max-w-
+4xl&quot;&gt;
+&lt;p class=&quot;font-semibold text-brunProfond&quot;&gt;
+Vous résidez en Côte d&#39;Ivoire / Afrique, en France, en Europe, dans les Pays du
+Golfe ($) ou à l&#39;étranger ?
+&lt;/p&gt;
+&lt;p&gt;
+M&amp;amp;M France Services Inter assure la gestion de votre logement en location
+courte durée afin d&#39;optimiser vos revenus tout en vous libérant des contraintes du quotidien.
+&lt;strong&gt;En Afrique&lt;/strong&gt;, nous pouvons opérer à distance et déployer un système
+innovant pas encore implanté localement, avec des tarifs compétitifs (&lt;strong&gt;15 % / 20 % /
+25 %&lt;/strong&gt;), tandis que l&#39;&lt;strong&gt;Europe &amp;amp; la France&lt;/strong&gt; appliquent
+&lt;strong&gt;15 % / 25 % / 30 %&lt;/strong&gt; et les &lt;strong&gt;Pays du Golfe &amp;amp;
+International&lt;/strong&gt; appliquent &lt;strong&gt;18 % / 25 % / 35 %&lt;/strong&gt;. Aucun lien ou
+mélange avec le beurre de karité ou les cartes NFC.
+&lt;/p&gt;
+&lt;!-- Récapitulatif clair des 3 grilles régionales --&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-3 gap-3 pt-1 text-xs sm:text-sm&quot;&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-creme border border-vertOlive/40&quot;&gt;
+&lt;div class=&quot;font-bold text-vertOlive&quot;&gt;Afrique &amp;amp; Côte d&#39;Ivoire (FCFA)&lt;/div&gt;
+&lt;div class=&quot;text-brunProfond font-semibold mt-0.5&quot;&gt;Essentielle 15 % • Confort 20
+% • Premium 25 %&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Gestion à distance + déploiement
+système innovant, tarifs compétitifs.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-creme border border-sableFonce&quot;&gt;
+&lt;div class=&quot;font-bold text-brunProfond&quot;&gt;Europe &amp;amp; France (€)&lt;/div&gt;
+&lt;div class=&quot;text-brunProfond font-semibold mt-0.5&quot;&gt;Essentielle 15 % • Confort 25
+% • Premium 30 %&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Gestion multi-plateformes, accueil,
+ménage, tarification &amp;amp; suivi.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-3.5 rounded-xl bg-creme border border-orMiel/50&quot;&gt;
+&lt;div class=&quot;font-bold text-violetPrune&quot;&gt;Pays du Golfe &amp;amp; International ($)&lt;/div&gt;
+&lt;div class=&quot;text-brunProfond font-semibold mt-0.5&quot;&gt;Essentielle 18 % • Confort 25
+% • Premium 35 %&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen mt-1&quot;&gt;Prise en charge adaptée aux marchés du
+Golfe &amp;amp; internationaux.&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Nos services de conciergerie --&gt;
+&lt;div class=&quot;space-y-5&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-end justify-between gap-3&quot;&gt;
+&lt;div&gt;
+
+&lt;span class=&quot;text-xs font-bold uppercase tracking-widest text-brunMoyen&quot;&gt;Formules
+de gestion locative courte durée&lt;/span&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl sm:text-3xl text-brunProfond mt-0.5&quot;&gt;
+Nos services de conciergerie
+&lt;/h3&gt;
+&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-services&#39;)&quot;
+class=&quot;px-4 py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-xs
+font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Formules
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 lg:grid-cols-3 gap-6&quot;&gt;
+&lt;!-- Formule Essentielle --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card p-6 flex
+flex-col justify-between space-y-5&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase tracking-wider text-vertOlive&quot;&gt;Formule 01 •
+Gestion administrative &amp;amp; commerciale&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Formule Essentielle&lt;/h4&gt;
+&lt;div id=&quot;rate-label-essentielle&quot; class=&quot;font-serif font-bold text-xl text-orMiel&quot;&gt;15 %
+des revenus locatifs encaissés&lt;/div&gt;
+&lt;div id=&quot;zone-rates-essentielle&quot; class=&quot;p-2.5 rounded-xl bg-creme border border-
+sableFonce text-xs text-brunProfond&quot;&gt;
+Afrique/CI : &lt;strong&gt;15 %&lt;/strong&gt; (75 000 FCFA sur 500 000 FCFA) •
+Europe/FR : &lt;strong&gt;15 %&lt;/strong&gt; • Golfe/Int ($) : &lt;strong&gt;18 %&lt;/strong&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Cette formule est idéale pour les propriétaires souhaitant déléguer uniquement la
+gestion administrative et commerciale de leur location.
+&lt;/p&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunProfond pt-1&quot;&gt;Inclus :&lt;/div&gt;
+&lt;ul class=&quot;space-y-2 text-xs sm:text-sm text-brunMoyen&quot;&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Création et optimisation de l&#39;annonce sur les plateformes de
+location&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Gestion des réservations et du calendrier&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Communication avec les voyageurs avant et pendant le
+séjour&lt;/span&gt;&lt;/li&gt;
+
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Conseils tarifaires&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-3 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;selectConciergerieFormula(&#39;essentielle&#39;)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-brunProfond hover:bg-brunMoyen text-creme
+text-xs font-bold transition cursor-pointer&quot;
+&gt;
+Choisir Formule Essentielle
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-essentielle&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Essentielle
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Formule Confort ⭐ --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border-2 border-violetPrune shadow-editorial p-6
+flex flex-col justify-between space-y-5&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase tracking-wider text-violetPrune&quot;&gt;La plus
+demandée&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Formule Confort ⭐&lt;/h4&gt;
+&lt;div id=&quot;rate-label-confort&quot; class=&quot;font-serif font-bold text-xl text-violetPrune&quot;&gt;20 %
+des revenus locatifs encaissés&lt;/div&gt;
+&lt;div id=&quot;zone-rates-confort&quot; class=&quot;p-2.5 rounded-xl bg-creme border border-
+violetPrune/30 text-xs text-brunProfond&quot;&gt;
+Afrique/CI : &lt;strong&gt;20 %&lt;/strong&gt; (100 000 FCFA sur 500 000 FCFA) •
+Europe/FR : &lt;strong&gt;25 %&lt;/strong&gt; • Golfe/Int ($) : &lt;strong&gt;25 %&lt;/strong&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Notre formule la plus demandée.
+&lt;/p&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunProfond pt-1&quot;&gt;Inclus :&lt;/div&gt;
+&lt;ul class=&quot;space-y-2 text-xs sm:text-sm text-brunMoyen&quot;&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-violetPrune font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Tous les services de la formule Essentielle&lt;/span&gt;&lt;/li&gt;
+
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-violetPrune font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Accueil des voyageurs et remise des clés (check-in / check-
+out)&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-violetPrune font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Ménage professionnel entre chaque location&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-violetPrune font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Gestion et fourniture du linge de maison (draps,
+serviettes)&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-violetPrune font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Assistance voyageurs pendant le séjour&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-3 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;selectConciergerieFormula(&#39;confort&#39;)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-violetPrune hover:opacity-95 text-creme text-xs
+font-bold transition cursor-pointer&quot;
+&gt;
+Choisir Formule Confort ⭐
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-confort&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Confort
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- Formule Premium --&gt;
+&lt;article class=&quot;rounded-2xl bg-white border border-sableFonce shadow-card p-6 flex
+flex-col justify-between space-y-5&quot;&gt;
+&lt;div class=&quot;space-y-3&quot;&gt;
+&lt;div class=&quot;text-xs font-bold uppercase tracking-wider text-orMiel&quot;&gt;Prise en charge
+complète&lt;/div&gt;
+&lt;h4 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Formule Premium&lt;/h4&gt;
+&lt;div id=&quot;rate-label-premium&quot; class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;25
+% des revenus locatifs encaissés&lt;/div&gt;
+&lt;div id=&quot;zone-rates-premium&quot; class=&quot;p-2.5 rounded-xl bg-creme border border-
+sableFonce text-xs text-brunProfond&quot;&gt;
+Afrique/CI : &lt;strong&gt;25 %&lt;/strong&gt; (125 000 FCFA sur 500 000 FCFA) •
+Europe/FR : &lt;strong&gt;30 %&lt;/strong&gt; • Golfe/Int ($) : &lt;strong&gt;35 %&lt;/strong&gt;
+&lt;/div&gt;
+
+&lt;p class=&quot;text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Pour les propriétaires souhaitant une prise en charge complète.
+&lt;/p&gt;
+&lt;div class=&quot;text-xs font-bold uppercase text-brunProfond pt-1&quot;&gt;Inclus :&lt;/div&gt;
+&lt;ul class=&quot;space-y-2 text-xs sm:text-sm text-brunMoyen&quot;&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-orMiel font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Tous les services de la formule Confort&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-orMiel font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Optimisation dynamique des tarifs selon la saison et la
+demande&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-orMiel font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Photos professionnelles et mise en valeur du logement&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-orMiel font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Suivi de l&#39;entretien et petites réparations / maintenance&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-orMiel font-
+bold&quot;&gt;✓&lt;/span&gt;&lt;span&gt;Reporting mensuel détaillé des revenus et de
+l&#39;occupation&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-2 pt-3 border-t border-sableFonce&quot;&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;selectConciergerieFormula(&#39;premium&#39;)&quot;
+class=&quot;w-full py-2.5 rounded-xl bg-orMiel hover:opacity-95 text-brunProfond text-
+xs font-bold transition cursor-pointer&quot;
+&gt;
+Choisir Formule Premium
+&lt;/button&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-premium&#39;)&quot;
+class=&quot;w-full py-2 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond text-
+xs font-semibold transition cursor-pointer&quot;
+&gt;
+Informations dédiées Premium
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Calculateur de rémunération (FCFA Afrique/CI, € Europe &amp; France, $ Golfe &amp;
+International) --&gt;
+&lt;div class=&quot;grid grid-cols-1 lg:grid-cols-12 gap-8&quot;&gt;
+&lt;div class=&quot;lg:col-span-6 space-y-6&quot;&gt;
+
+&lt;div class=&quot;p-6 rounded-2xl bg-white border border-sableFonce shadow-card space-
+y-4&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-center justify-between gap-2&quot;&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;Comment fonctionne la
+rémunération ?&lt;/h3&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-remuneration&#39;)&quot;
+class=&quot;px-3 py-1.5 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond
+text-xs font-semibold cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Nos honoraires sont calculés en pourcentage des revenus locatifs réellement
+encaissés. Vous ne payez que lorsque votre logement génère des revenus. En Afrique,
+notre gestion à distance et l&#39;installation d&#39;un système novateur permettent de proposer une
+grille accessible et compétitive (&lt;strong&gt;15 % / 20 % / 25 %&lt;/strong&gt;).
+&lt;/p&gt;
+&lt;!-- Exemple de référence officiel (Revenus locatifs mensuels : 500 000 FCFA -&gt; 75
+000 / 100 000 / 125 000 FCFA + équivalents € &amp; $) --&gt;
+&lt;div class=&quot;rounded-xl bg-creme border border-orMiel/50 p-4 space-y-2 text-sm&quot;&gt;
+&lt;div class=&quot;font-bold text-brunProfond&quot;&gt;
+Exemple de calcul — Revenus locatifs mensuels : 500 000 FCFA (~762,25 € •
+~$827.00)
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between gap-2&quot;&gt;
+&lt;span&gt;- Formule Essentielle (15 % Afrique) :&lt;/span&gt;
+&lt;strong class=&quot;text-brunProfond&quot;&gt;75 000 FCFA (~114,34 € • ~$124.05)&lt;/strong&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between gap-2&quot;&gt;
+&lt;span&gt;- Formule Confort (20 % Afrique) :&lt;/span&gt;
+&lt;strong class=&quot;text-violetPrune&quot;&gt;100 000 FCFA (~152,45 € • ~$165.40)&lt;/strong&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between gap-2&quot;&gt;
+&lt;span&gt;- Formule Premium (25 % Afrique) :&lt;/span&gt;
+&lt;strong class=&quot;text-brunProfond&quot;&gt;125 000 FCFA (~190,56 € • ~$206.75)&lt;/strong&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Sélecteur de zone &amp; devise active --&gt;
+&lt;div class=&quot;space-y-1.5&quot;&gt;
+&lt;span class=&quot;block text-xs font-bold uppercase tracking-wider text-
+brunMoyen&quot;&gt;Zone &amp;amp; devise active :&lt;/span&gt;
+&lt;div class=&quot;flex flex-wrap items-center gap-2&quot;&gt;
+&lt;button
+
+id=&quot;curr-btn-fcfa&quot;
+type=&quot;button&quot;
+onclick=&quot;setConciergerieCurrency(&#39;FCFA&#39;)&quot;
+class=&quot;px-3 py-1.5 rounded-xl text-xs font-semibold bg-violetPrune text-creme
+cursor-pointer&quot;
+&gt;
+Afrique &amp;amp; CI (FCFA • 15/20/25%)
+&lt;/button&gt;
+&lt;button
+id=&quot;curr-btn-eur&quot;
+type=&quot;button&quot;
+onclick=&quot;setConciergerieCurrency(&#39;EUR&#39;)&quot;
+class=&quot;px-3 py-1.5 rounded-xl text-xs font-semibold bg-sable text-brunProfond
+border border-sableFonce cursor-pointer&quot;
+&gt;
+Europe &amp;amp; France (€ • 15/25/30%)
+&lt;/button&gt;
+&lt;button
+id=&quot;curr-btn-usd&quot;
+type=&quot;button&quot;
+onclick=&quot;setConciergerieCurrency(&#39;USD&#39;)&quot;
+class=&quot;px-3 py-1.5 rounded-xl text-xs font-semibold bg-sable text-brunProfond
+border border-sableFonce cursor-pointer&quot;
+&gt;
+Golfe &amp;amp; Int ($ • 18/25/35%)
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label id=&quot;rent-input-label&quot; for=&quot;rent-input-amount&quot; class=&quot;block text-xs font-bold
+uppercase tracking-wider text-brunMoyen mb-1.5&quot;&gt;
+Revenus locatifs mensuels estimés (FCFA — Afrique &amp;amp; Côte d&#39;Ivoire)
+&lt;/label&gt;
+&lt;input
+id=&quot;rent-input-amount&quot;
+type=&quot;number&quot;
+min=&quot;0&quot;
+step=&quot;10000&quot;
+value=&quot;500000&quot;
+oninput=&quot;updateRentCalculator()&quot;
+class=&quot;w-full px-4 py-2.5 rounded-xl bg-creme border border-sableFonce text-sm
+font-semibold text-brunProfond&quot;
+/&gt;
+&lt;/div&gt;
+&lt;!-- Résultats dynamiques dans la devise choisie + conversions --&gt;
+
+&lt;div class=&quot;rounded-xl bg-sable/60 border border-sableFonce p-4 space-y-2 text-
+sm&quot;&gt;
+&lt;div class=&quot;font-bold text-brunProfond&quot;&gt;
+Simulation personnalisée : &lt;span id=&quot;calc-base-rent&quot;&gt;500 000 FCFA&lt;/span&gt;
+&lt;/div&gt;
+&lt;div id=&quot;calc-conversions-line&quot; class=&quot;text-xs text-brunMoyen pb-1 border-b border-
+sableFonce/80&quot;&gt;
+Équivalents : 500 000 FCFA • 762,25 € • $827.00 (Golfe &amp;amp; Int)
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between items-baseline gap-2&quot;&gt;
+&lt;span id=&quot;calc-label-essentielle&quot;&gt;- Formule Essentielle (15 %) :&lt;/span&gt;
+&lt;span class=&quot;text-right&quot;&gt;
+&lt;strong id=&quot;calc-fee-essentielle&quot; class=&quot;text-brunProfond&quot;&gt;75 000
+FCFA&lt;/strong&gt;
+&lt;span id=&quot;calc-sub-essentielle&quot; class=&quot;block text-xs text-brunMoyen&quot;&gt;(~114,34 €
+• ~$124.05)&lt;/span&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between items-baseline gap-2&quot;&gt;
+&lt;span id=&quot;calc-label-confort&quot;&gt;- Formule Confort (20 %) :&lt;/span&gt;
+&lt;span class=&quot;text-right&quot;&gt;
+&lt;strong id=&quot;calc-fee-confort&quot; class=&quot;text-violetPrune&quot;&gt;100 000 FCFA&lt;/strong&gt;
+&lt;span id=&quot;calc-sub-confort&quot; class=&quot;block text-xs text-brunMoyen&quot;&gt;(~152,45 € •
+~$165.40)&lt;/span&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between items-baseline gap-2&quot;&gt;
+&lt;span id=&quot;calc-label-premium&quot;&gt;- Formule Premium (25 %) :&lt;/span&gt;
+&lt;span class=&quot;text-right&quot;&gt;
+&lt;strong id=&quot;calc-fee-premium&quot; class=&quot;text-brunProfond&quot;&gt;125 000
+FCFA&lt;/strong&gt;
+&lt;span id=&quot;calc-sub-premium&quot; class=&quot;block text-xs text-brunMoyen&quot;&gt;(~190,56 € •
+~$206.75)&lt;/span&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;p-6 rounded-2xl bg-white border border-sableFonce shadow-card space-
+y-3&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-center justify-between gap-2&quot;&gt;
+&lt;h4 class=&quot;font-serif font-bold text-xl text-brunProfond&quot;&gt;Pourquoi choisir notre
+conciergerie ?&lt;/h4&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-avantages&#39;)&quot;
+class=&quot;px-3 py-1.5 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond
+text-xs font-semibold cursor-pointer&quot;
+
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;ul class=&quot;space-y-2 text-xs sm:text-sm text-brunMoyen&quot;&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;•&lt;/span&gt;&lt;span&gt;&lt;strong&gt;Gain de temps :&lt;/strong&gt; nous gérons l&#39;ensemble des
+opérations quotidiennes et le suivi à distance.&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;•&lt;/span&gt;&lt;span&gt;&lt;strong&gt;Rentabilité optimisée :&lt;/strong&gt; tarification adaptée aux
+périodes et suivi rigoureux des réservations.&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;•&lt;/span&gt;&lt;span&gt;&lt;strong&gt;Système innovant en Afrique :&lt;/strong&gt; déploiement à
+distance d&#39;un système pas encore implanté localement avec des tarifs compétitifs (15 % / 20
+% / 25 %).&lt;/span&gt;&lt;/li&gt;
+&lt;li class=&quot;flex items-start gap-2&quot;&gt;&lt;span class=&quot;text-vertOlive font-
+bold&quot;&gt;•&lt;/span&gt;&lt;span&gt;&lt;strong&gt;Grilles dédiées Europe &amp;amp; Golfe :&lt;/strong&gt; 15 % / 25 % /
+30 % en Europe &amp;amp; France (€) et 18 % / 25 % / 35 % dans les Pays du Golfe &amp;amp;
+International ($).&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Formulaire Étude Gratuite de Logement (strictement dédié à la Conciergerie) --&gt;
+&lt;div class=&quot;lg:col-span-6&quot;&gt;
+&lt;form onsubmit=&quot;handleConciergerieStudySubmit(event)&quot; class=&quot;p-6 sm:p-8 rounded-
+2xl bg-white border border-sableFonce shadow-editorial space-y-4&quot;&gt;
+&lt;div class=&quot;flex flex-wrap items-center justify-between gap-2&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;text-xs font-bold uppercase tracking-wider text-
+violetPrune&quot;&gt;Conciergerie • FCFA • € • $&lt;/span&gt;
+&lt;h3 class=&quot;font-serif font-bold text-2xl text-brunProfond mt-0.5&quot;&gt;
+Demander une étude gratuite de votre logement
+&lt;/h3&gt;
+&lt;/div&gt;
+&lt;button
+type=&quot;button&quot;
+onclick=&quot;openDedicatedInfo(&#39;conciergerie-etude&#39;)&quot;
+class=&quot;px-3 py-1.5 rounded-xl bg-sable hover:bg-sableFonce text-brunProfond
+text-xs font-semibold cursor-pointer&quot;
+&gt;
+Informations dédiées
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-sm text-brunMoyen leading-relaxed&quot;&gt;
+Découvrez le potentiel locatif de votre bien et recevez une estimation personnalisée
+sans engagement.
+&lt;/p&gt;
+
+&lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4&quot;&gt;
+&lt;div&gt;
+&lt;label for=&quot;conc-owner&quot; class=&quot;block text-xs font-bold uppercase text-brunMoyen
+mb-1&quot;&gt;Nom du propriétaire *&lt;/label&gt;
+&lt;input id=&quot;conc-owner&quot; type=&quot;text&quot; required placeholder=&quot;Votre nom complet&quot;
+class=&quot;w-full px-4 py-2.5 rounded-xl bg-creme border border-sableFonce text-sm text-
+brunProfond&quot; /&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label for=&quot;conc-residence&quot; class=&quot;block text-xs font-bold uppercase text-
+brunMoyen mb-1&quot;&gt;Zone / Pays du bien ou résidence *&lt;/label&gt;
+&lt;select id=&quot;conc-residence&quot; class=&quot;w-full px-4 py-2.5 rounded-xl bg-creme border
+border-sableFonce text-sm text-brunProfond cursor-pointer&quot;&gt;
+&lt;option value=&quot;Côte d&#39;Ivoire &amp; Afrique (FCFA • 15/20/25%)&quot; selected&gt;Côte
+d&#39;Ivoire &amp;amp; Afrique (FCFA • 15 % / 20 % / 25 %)&lt;/option&gt;
+&lt;option value=&quot;France &amp; Europe (€ • 15/25/30%)&quot;&gt;France &amp;amp; Europe (€ • 15
+% / 25 % / 30 %)&lt;/option&gt;
+&lt;option value=&quot;Pays du Golfe &amp; International ($ • 18/25/35%)&quot;&gt;Pays du Golfe
+&amp;amp; International ($ • 18 % / 25 % / 35 %)&lt;/option&gt;
+&lt;/select&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4&quot;&gt;
+&lt;div&gt;
+&lt;label for=&quot;conc-city&quot; class=&quot;block text-xs font-bold uppercase text-brunMoyen
+mb-1&quot;&gt;Ville / Quartier du logement *&lt;/label&gt;
+&lt;input id=&quot;conc-city&quot; type=&quot;text&quot; required placeholder=&quot;Ex. Abidjan, Korhogo,
+Paris, Dubaï, Doha...&quot; class=&quot;w-full px-4 py-2.5 rounded-xl bg-creme border border-
+sableFonce text-sm text-brunProfond&quot; /&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label for=&quot;conc-formula&quot; class=&quot;block text-xs font-bold uppercase text-
+brunMoyen mb-1&quot;&gt;Formule souhaitée&lt;/label&gt;
+&lt;select id=&quot;conc-formula&quot; class=&quot;w-full px-4 py-2.5 rounded-xl bg-creme border
+border-sableFonce text-sm text-brunProfond cursor-pointer&quot;&gt;
+&lt;option id=&quot;opt-formula-essentielle&quot; value=&quot;Formule Essentielle (15 %)&quot;&gt;Formule
+Essentielle (15 %)&lt;/option&gt;
+&lt;option id=&quot;opt-formula-confort&quot; value=&quot;Formule Confort ⭐ (20 %)&quot; selected&gt;Formule
+Confort ⭐ (20 %)&lt;/option&gt;
+&lt;option id=&quot;opt-formula-premium&quot; value=&quot;Formule Premium (25 %)&quot;&gt;Formule
+Premium (25 %)&lt;/option&gt;
+&lt;/select&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;label for=&quot;conc-notes&quot; class=&quot;block text-xs font-bold uppercase text-brunMoyen
+mb-1&quot;&gt;Informations sur le logement&lt;/label&gt;
+&lt;textarea id=&quot;conc-notes&quot; rows=&quot;3&quot; placeholder=&quot;Type de bien, capacité,
+disponibilité, revenus estimés en FCFA, € ou $...&quot; class=&quot;w-full px-4 py-2.5 rounded-xl bg-
+creme border border-sableFonce text-sm text-brunProfond&quot;&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div id=&quot;conc-feedback&quot; class=&quot;hidden p-3.5 rounded-xl bg-vertOlive/15 border
+border-vertOlive text-vertOlive text-xs sm:text-sm font-medium&quot;&gt;&lt;/div&gt;
+&lt;button
+type=&quot;submit&quot;
+class=&quot;w-full py-3 rounded-xl bg-brunProfond hover:bg-brunMoyen text-creme text-
+sm font-bold shadow-card transition cursor-pointer&quot;
+&gt;
+Envoyer ma demande d&#39;étude gratuite (Conciergerie)
+&lt;/button&gt;
+&lt;/form&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/main&gt;
+&lt;!-- Pied de page avec les 3 boutons d&#39;accès direct aux univers --&gt;
+&lt;footer class=&quot;bg-brunProfond text-creme py-10 mt-10&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center
+justify-between gap-4 text-xs sm:text-sm&quot;&gt;
+&lt;div&gt;
+© &lt;span id=&quot;current-year&quot;&gt;2026&lt;/span&gt; &lt;strong&gt;M&amp;amp;M FRANCE SERVICES
+INTER&lt;/strong&gt; • Univers strictement séparés • FCFA, € &amp;amp; $.
+&lt;/div&gt;
+&lt;div class=&quot;flex flex-wrap items-center gap-2&quot;&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;selectUniverse(&#39;karite&#39;, true)&quot; class=&quot;px-3 py-1.5
+rounded-lg bg-white/10 hover:bg-vertOlive text-creme cursor-pointer&quot;&gt;Les Douceurs de
+Noumouni&lt;/button&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;selectUniverse(&#39;nfc&#39;, true)&quot; class=&quot;px-3 py-1.5 rounded-
+lg bg-white/10 hover:bg-violetPrune text-creme cursor-pointer&quot;&gt;Cartes NFC&lt;/button&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;selectUniverse(&#39;conciergerie&#39;, true)&quot; class=&quot;px-3 py-1.5
+rounded-lg bg-white/10 hover:bg-orMiel hover:text-brunProfond text-creme cursor-
+pointer&quot;&gt;Conciergerie&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/footer&gt;
+
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;!-- MODALE D&#39;INFORMATIONS DÉDIÉES (STRICTEMENT ISOLÉE PAR UNIVERS) --&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;div id=&quot;info-modal&quot; class=&quot;fixed inset-0 z-50 hidden items-center justify-center p-4 bg-
+black/60&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;info-modal-title&quot;&gt;
+&lt;div class=&quot;bg-creme border border-sableFonce rounded-2xl max-w-lg w-full p-6 shadow-
+editorial space-y-4&quot;&gt;
+&lt;div class=&quot;flex items-start justify-between gap-3&quot;&gt;
+&lt;div&gt;
+&lt;span id=&quot;info-modal-universe&quot; class=&quot;text-xs font-bold uppercase tracking-wider text-
+orMiel&quot;&gt;&lt;/span&gt;
+&lt;h3 id=&quot;info-modal-title&quot; class=&quot;font-serif font-bold text-2xl text-brunProfond mt-
+0.5&quot;&gt;&lt;/h3&gt;
+&lt;/div&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;closeDedicatedInfo()&quot; class=&quot;px-2.5 py-1 rounded-lg bg-
+sable hover:bg-sableFonce text-brunProfond text-xs font-bold cursor-pointer&quot;&gt;✕&lt;/button&gt;
+&lt;/div&gt;
+&lt;div id=&quot;info-modal-price&quot; class=&quot;text-sm font-bold text-violetPrune&quot;&gt;&lt;/div&gt;
+&lt;ul id=&quot;info-modal-points&quot; class=&quot;space-y-2 text-xs sm:text-sm text-brunMoyen list-disc
+pl-5&quot;&gt;&lt;/ul&gt;
+&lt;div class=&quot;pt-2 flex justify-end&quot;&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;closeDedicatedInfo()&quot; class=&quot;px-4 py-2 rounded-xl bg-
+brunProfond text-creme text-xs font-bold cursor-pointer&quot;&gt;Fermer&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;!-- TIROIR DÉDIÉ PAR UNIVERS (PANIER KARITÉ / PANIER NFC / DOSSIER
+CONCIERGERIE) --&gt;
+&lt;!--
+===================================================================== -
+-&gt;
+&lt;div id=&quot;universe-drawer&quot; class=&quot;fixed inset-0 z-50 hidden justify-end bg-black/55&quot;
+role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;drawer-title&quot;&gt;
+&lt;div class=&quot;bg-creme w-full max-w-md h-full p-6 shadow-editorial flex flex-col justify-
+between overflow-y-auto&quot;&gt;
+&lt;div class=&quot;space-y-4&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between border-b border-sableFonce pb-3&quot;&gt;
+&lt;div&gt;
+
+&lt;div id=&quot;drawer-kicker&quot; class=&quot;text-[11px] font-bold uppercase tracking-wider text-
+orMiel&quot;&gt;&lt;/div&gt;
+&lt;h3 id=&quot;drawer-title&quot; class=&quot;font-serif font-bold text-2xl text-brunProfond&quot;&gt;&lt;/h3&gt;
+&lt;/div&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;closeUniverseDrawer()&quot; class=&quot;px-3 py-1.5 rounded-xl
+bg-sable hover:bg-sableFonce text-brunProfond text-xs font-bold cursor-
+pointer&quot;&gt;Fermer&lt;/button&gt;
+&lt;/div&gt;
+&lt;div id=&quot;drawer-body&quot; class=&quot;space-y-3 text-sm&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;drawer-footer&quot; class=&quot;pt-4 border-t border-sableFonce space-y-3&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Toast discret --&gt;
+&lt;div id=&quot;toast-box&quot; class=&quot;fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5
+rounded-xl bg-brunProfond text-creme text-xs sm:text-sm font-semibold shadow-editorial
+border border-orClair/40&quot;&gt;&lt;/div&gt;
+&lt;script&gt;
+// Taux indicatifs de conversion
+const EUR_TO_FCFA = 655.957;
+const EUR_TO_USD = 1.085;
+// Pourcentages exacts par zone géographique :
+// Afrique &amp; Côte d&#39;Ivoire (FCFA) : 15 % Essentielle, 20 % Confort, 25 % Premium
+// Europe &amp; France (€) : 15 % Essentielle, 25 % Confort, 30 % Premium
+// Pays du Golfe &amp; International ($) : 18 % Essentielle, 25 % Confort, 35 % Premium
+const CONCIERGERIE_RATES_BY_CURRENCY = {
+FCFA: {
+zoneLabel: &#39;Afrique &amp; Côte d’Ivoire (FCFA)&#39;,
+essentielle: 15,
+confort: 20,
+premium: 25
+},
+EUR: {
+zoneLabel: &#39;Europe &amp; France (€)&#39;,
+essentielle: 15,
+confort: 25,
+premium: 30
+},
+USD: {
+zoneLabel: &#39;Pays du Golfe &amp; International ($)&#39;,
+essentielle: 18,
+confort: 25,
+premium: 35
+}
+
+};
+// Étapes ordonnées (01 à 04) de la fabrication artisanale
+const KARITE_STEPS_ORDERED = [
+{ code: &#39;01&#39;, title: &#39;Récolte &amp; sélection des noix&#39; },
+{ code: &#39;02&#39;, title: &#39;Concassage &amp; torréfaction douce&#39; },
+{ code: &#39;03&#39;, title: &#39;Mouture &amp; barattage manuel&#39; },
+{ code: &#39;04&#39;, title: &#39;Cuisson, décantation &amp; conditionnement&#39; }
+];
+// Base d&#39;informations dédiées strictement isolées par univers
+const DEDICATED_INFO_DB = {
+// Univers 1 — Karité (Détail, Fût 25 kg B2B &amp; Fût 190 kg Industriel)
+&#39;karite-origine&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Les Douceurs de Noumouni&#39;,
+title: &#39;Terroirs de Korhogo (Poro) et d’Odienné (Kabadougou)&#39;,
+price: &#39;Détail • Fût 25 kg (B2B) • Fût 190 kg (Industriel) HT&#39;,
+points: [
+&#39;Récolte raisonnée des noix de karité dans le nord de la Côte d’Ivoire pour la France,
+l’Europe, l’Afrique, les États-Unis, les Pays du Golfe et l’international.&#39;,
+&#39;Fût 25 kg (B2B) : 275 € HT (Brut) · 255 € HT (Semi-Raffiné) · 235 € HT (Raffiné).&#39;,
+&#39;Fût 190 kg (Industriel) : 1 710 € HT (Brut) · 1 590 € HT (Semi-Raffiné) · 1 480 € HT
+(Raffiné).&#39;
+]
+},
+&#39;karite-fabrication&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Les Douceurs de Noumouni&#39;,
+title: &#39;Fabrication artisanale ordonnée (01 à 04)&#39;,
+price: &#39;Étapes 01 → 02 → 03 → 04&#39;,
+points: KARITE_STEPS_ORDERED.map(s =&gt; `Étape ${s.code} : ${s.title}`)
+},
+&#39;karite-etape-01&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Étape 01 / 04&#39;,
+title: &#39;01 — Récolte &amp; sélection des noix&#39;,
+price: &#39;Korhogo &amp; Odienné (Nord Côte d’Ivoire)&#39;,
+points: [&#39;Ramassage des fruits tombés à maturité et sélection rigoureuse des amandes
+saines.&#39;]
+},
+&#39;karite-etape-02&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Étape 02 / 04&#39;,
+title: &#39;02 — Concassage &amp; torréfaction douce&#39;,
+price: &#39;Préparation artisanale maîtrisée&#39;,
+points: [&#39;Concassage des coques et torréfaction douce préservant les propriétés
+naturelles du karité.&#39;]
+},
+&#39;karite-etape-03&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Étape 03 / 04&#39;,
+
+title: &#39;03 — Mouture &amp; barattage manuel&#39;,
+price: &#39;Émulsion traditionnelle&#39;,
+points: [&#39;Mouture fine et barattage manuel à l’eau claire pour extraire la crème de
+karité.&#39;]
+},
+&#39;karite-etape-04&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Étape 04 / 04&#39;,
+title: &#39;04 — Cuisson, décantation &amp; conditionnement&#39;,
+price: &#39;Mise en pot, Fût 25 kg B2B &amp; Fût 190 kg Industriel&#39;,
+points: [&#39;Purification douce, décantation naturelle et conditionnement en pot, fût 25 kg
+(B2B) ou fût 190 kg (Industriel).&#39;]
+},
+&#39;karite-100g&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Format 100 g&#39;,
+title: &#39;Pot Karité 100 g — Les Douceurs de Noumouni&#39;,
+price: &#39;9,90 € (~6 494 FCFA • ~$10.74)&#39;,
+points: [&#39;Format nomade pratique pour le sac, les voyages, les lèvres, les mains et les
+zones sèches.&#39;]
+},
+&#39;karite-250g&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Format 250 g&#39;,
+title: &#39;Pot Karité 250 g — Les Douceurs de Noumouni&#39;,
+price: &#39;18,90 € (~12 398 FCFA • ~$20.51)&#39;,
+points: [&#39;Le format quotidien le plus choisi pour le corps, les cheveux et l’entretien
+familial.&#39;]
+},
+&#39;karite-500g&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Format 500 g&#39;,
+title: &#39;Pot Karité 500 g — Les Douceurs de Noumouni&#39;,
+price: &#39;32,90 € (~21 581 FCFA • ~$35.70)&#39;,
+points: [&#39;Format familial généreux ou formulations artisanales.&#39;]
+},
+&#39;karite-1kg&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Format 1 kg&#39;,
+title: &#39;Pot Karité 1 kg — Les Douceurs de Noumouni&#39;,
+price: &#39;58,00 € (~38 046 FCFA • ~$62.93)&#39;,
+points: [&#39;Format atelier, professionnels, instituts et commandes internationales (CI, FR,
+EU, USA, Golfe).&#39;]
+},
+&#39;karite-futs-overview&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Fût 25 kg (B2B) &amp; Fût 190 kg (Industriel)&#39;,
+title: &#39;Tarifs Professionnels B2B (25 kg) &amp; Industriels (190 kg) HT&#39;,
+price: &#39;25 kg B2B : 275 / 255 / 235 € HT • 190 kg Industriel : 1 710 / 1 590 / 1 480 € HT&#39;,
+points: [
+&#39;Fût 25 kg (B2B) : 275 € HT (Brut) · 255 € HT (Semi-Raffiné) · 235 € HT (Raffiné).&#39;,
+&#39;Fût 190 kg (Industriel) : 1 710 € HT (Brut) · 1 590 € HT (Semi-Raffiné) · 1 480 € HT
+(Raffiné).&#39;,
+&#39;Tous les montants sont indiqués en € HT avec conversion indicative en $ et FCFA.&#39;
+
+]
+},
+&#39;fut-25kg-brut&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Fût 25 kg (B2B)&#39;,
+title: &#39;Fût 25 kg (B2B) — Brut — Les Douceurs de Noumouni&#39;,
+price: &#39;275 € HT (~$298.38 • ~180 388 FCFA)&#39;,
+points: [
+&#39;Conditionnement B2B en fût de 25 kg de beurre de karité brut.&#39;,
+&#39;Tarif : 275 € HT.&#39;
+]
+},
+&#39;fut-25kg-semi&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Fût 25 kg (B2B)&#39;,
+title: &#39;Fût 25 kg (B2B) — Semi-Raffiné — Les Douceurs de Noumouni&#39;,
+price: &#39;255 € HT (~$276.68 • ~167 269 FCFA)&#39;,
+points: [
+&#39;Conditionnement B2B en fût de 25 kg de beurre de karité semi-raffiné.&#39;,
+&#39;Tarif : 255 € HT.&#39;
+]
+},
+&#39;fut-25kg-raffine&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Fût 25 kg (B2B)&#39;,
+title: &#39;Fût 25 kg (B2B) — Raffiné — Les Douceurs de Noumouni&#39;,
+price: &#39;235 € HT (~$254.98 • ~154 150 FCFA)&#39;,
+points: [
+&#39;Conditionnement B2B en fût de 25 kg de beurre de karité raffiné.&#39;,
+&#39;Tarif : 235 € HT.&#39;
+]
+},
+&#39;fut-190kg-brut&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Fût 190 kg (Industriel)&#39;,
+title: &#39;Fût 190 kg (Industriel) — Brut — Les Douceurs de Noumouni&#39;,
+price: &#39;1 710 € HT (~$1 855.35 • ~1 121 686 FCFA)&#39;,
+points: [
+&#39;Conditionnement industriel en fût de 190 kg de beurre de karité brut.&#39;,
+&#39;Tarif : 1 710 € HT.&#39;
+]
+},
+&#39;fut-190kg-semi&#39;: {
+universe: &#39;Univers 01 • Beurre de Karité — Fût 190 kg (Industriel)&#39;,
+title: &#39;Fût 190 kg (Industriel) — Semi-Raffiné — Les Douceurs de Noumouni&#39;,
+price: &#39;1 590 € HT (~$1 725.15 • ~1 042 972 FCFA)&#39;,
+points: [
+&#39;Conditionnement industriel en fût de 190 kg de beurre de karité semi-raffiné.&#39;,
+&#39;Tarif : 1 590 € HT.&#39;
+]
+},
+&#39;fut-190kg-raffine&#39;: {
+
+universe: &#39;Univers 01 • Beurre de Karité — Fût 190 kg (Industriel)&#39;,
+title: &#39;Fût 190 kg (Industriel) — Raffiné — Les Douceurs de Noumouni&#39;,
+price: &#39;1 480 € HT (~$1 605.80 • ~970 816 FCFA)&#39;,
+points: [
+&#39;Conditionnement industriel en fût de 190 kg de beurre de karité raffiné.&#39;,
+&#39;Tarif : 1 480 € HT.&#39;
+]
+},
+// Univers 2 — Cartes NFC
+&#39;nfc-presentation&#39;: {
+universe: &#39;Univers 02 • Solutions Digitales — Cartes NFC (MMFI)&#39;,
+title: &#39;Cartes de visite &amp; supports connectés NFC&#39;,
+price: &#39;Disponible en France, Europe, Afrique/CI, USA, Golfe ($) &amp; International&#39;,
+points: [
+&#39;Partage instantané de votre profil professionnel, site web, coordonnées ou lien digital
+par simple contact NFC ou QR code.&#39;,
+&#39;Quatre finitions distinctes : PVC, Bois naturel, Acier inoxydable argenté et Acier
+inoxydable doré.&#39;
+]
+},
+&#39;nfc-pvc&#39;: {
+universe: &#39;Univers 02 • Cartes NFC — Modèle PVC&#39;,
+title: &#39;Carte NFC PVC Professionnelle&#39;,
+price: &#39;À partir de 29,90 € (~19 613 FCFA • ~$32.44)&#39;,
+points: [&#39;Légère, résistante et économique pour équiper vos équipes ou démarrer votre
+carte connectée.&#39;]
+},
+&#39;nfc-wood&#39;: {
+universe: &#39;Univers 02 • Cartes NFC — Modèle Bois&#39;,
+title: &#39;Carte NFC Bois Naturel Premium&#39;,
+price: &#39;À partir de 59,90 € (~39 292 FCFA • ~$64.99)&#39;,
+points: [&#39;Finition bois naturel gravé au laser avec puce NFC intégrée.&#39;]
+},
+&#39;nfc-silver&#39;: {
+universe: &#39;Univers 02 • Cartes NFC — Modèle Acier Argenté&#39;,
+title: &#39;Carte NFC Acier Inoxydable Argenté&#39;,
+price: &#39;À partir de 79,90 € (~52 411 FCFA • ~$86.69)&#39;,
+points: [&#39;Finition métallique argentée brossée alliant élégance et durabilité.&#39;]
+},
+&#39;nfc-gold&#39;: {
+universe: &#39;Univers 02 • Cartes NFC — Modèle Acier Doré&#39;,
+title: &#39;Carte NFC Acier Inoxydable Doré&#39;,
+price: &#39;À partir de 89,90 € (~58 971 FCFA • ~$97.54)&#39;,
+points: [&#39;Finition dorée prestige dédiée aux dirigeants, rendez-vous d’affaires et
+événements VIP.&#39;]
+},
+
+// Univers 3 — Conciergerie (Afrique 15/20/25% • Europe 15/25/30% • Golfe 18/25/35%)
+&#39;conciergerie-presentation&#39;: {
+universe: &#39;Univers 03 • Conciergerie M&amp;M France Services Inter&#39;,
+title: &#39;Confiez-nous votre logement, profitez de vos revenus en toute sérénité&#39;,
+price: &#39;Afrique : 15/20/25% • Europe : 15/25/30% • Golfe : 18/25/35%&#39;,
+points: [
+&#39;Gestion de votre logement en location courte durée en Côte d’Ivoire / Afrique, en
+France, en Europe, dans les Pays du Golfe ($) ou à l’étranger.&#39;,
+&#39;En Afrique, gestion à distance et déploiement d’un système innovant pas encore
+implanté localement à tarifs compétitifs (15 % / 20 % / 25 %) ; Europe &amp; France : 15 % / 25
+% / 30 % ; Pays du Golfe &amp; International : 18 % / 25 % / 35 %.&#39;
+]
+},
+&#39;conciergerie-services&#39;: {
+universe: &#39;Univers 03 • Conciergerie M&amp;M France Services Inter&#39;,
+title: &#39;Nos formules de conciergerie par zone&#39;,
+price: &#39;Afrique/CI (15/20/25%) • Europe/FR (15/25/30%) • Golfe/Int (18/25/35%)&#39;,
+points: [
+&#39;Afrique &amp; Côte d’Ivoire (FCFA) : Essentielle 15 %, Confort ⭐ 20 %, Premium 25 %.&#39;,
+&#39;Europe &amp; France (€) : Essentielle 15 %, Confort ⭐ 25 %, Premium 30 %.&#39;,
+&#39;Pays du Golfe &amp; International ($) : Essentielle 18 %, Confort ⭐ 25 %, Premium 35 %.&#39;
+]
+},
+&#39;conciergerie-essentielle&#39;: {
+universe: &#39;Univers 03 • Conciergerie — Formule Essentielle&#39;,
+title: &#39;Formule Essentielle&#39;,
+price: &#39;Afrique/CI : 15 % • Europe/FR : 15 % • Golfe/Int : 18 %&#39;,
+points: [
+&#39;Création et optimisation de l’annonce sur les plateformes de location.&#39;,
+&#39;Gestion des réservations, du calendrier, communication voyageurs et conseils
+tarifaires.&#39;
+]
+},
+&#39;conciergerie-confort&#39;: {
+universe: &#39;Univers 03 • Conciergerie — Formule Confort ⭐&#39;,
+title: &#39;Formule Confort ⭐&#39;,
+price: &#39;Afrique/CI : 20 % • Europe/FR : 25 % • Golfe/Int : 25 %&#39;,
+points: [
+&#39;Inclut la formule Essentielle plus l’accueil voyageurs (check-in / check-out), le
+ménage professionnel, la gestion/fourniture du linge et l’assistance pendant le séjour.&#39;
+]
+},
+&#39;conciergerie-premium&#39;: {
+universe: &#39;Univers 03 • Conciergerie — Formule Premium&#39;,
+title: &#39;Formule Premium&#39;,
+price: &#39;Afrique/CI : 25 % • Europe/FR : 30 % • Golfe/Int : 35 %&#39;,
+points: [
+
+&#39;Prise en charge complète incluant la formule Confort, l’optimisation dynamique des
+tarifs, les photos/mise en valeur, le suivi d’entretien/maintenance et le reporting mensuel.&#39;
+]
+},
+&#39;conciergerie-remuneration&#39;: {
+universe: &#39;Univers 03 • Conciergerie — Rémunération &amp; Exemple 500 000 FCFA&#39;,
+title: &#39;Calcul des honoraires sur revenus encaissés&#39;,
+price: &#39;Exemple : 500 000 FCFA → 75 000 / 100 000 / 125 000 FCFA (Afrique)&#39;,
+points: [
+&#39;Sur 500 000 FCFA de revenus locatifs mensuels en Afrique (15 % / 20 % / 25 %) : 75
+000 FCFA (Essentielle), 100 000 FCFA (Confort) et 125 000 FCFA (Premium).&#39;,
+&#39;Basculez entre FCFA (Afrique/CI : 15/20/25%), € (Europe/France : 15/25/30%) et $
+(Golfe/International : 18/25/35%) dans le calculateur.&#39;
+]
+},
+&#39;conciergerie-avantages&#39;: {
+universe: &#39;Univers 03 • Conciergerie M&amp;M France Services Inter&#39;,
+title: &#39;Avantages de la gestion avec MMFI&#39;,
+price: &#39;Gestion à distance &amp; système novateur en Afrique&#39;,
+points: [
+&#39;Gain de temps, optimisation des revenus locatifs et suivi transparent.&#39;,
+&#39;En Afrique, déploiement à distance d’un système innovant non encore implanté
+localement avec des tarifs compétitifs.&#39;
+]
+},
+&#39;conciergerie-etude&#39;: {
+universe: &#39;Univers 03 • Conciergerie M&amp;M France Services Inter&#39;,
+title: &#39;Demander une étude gratuite de votre logement&#39;,
+price: &#39;Estimation personnalisée sans engagement&#39;,
+points: [&#39;Découvrez le potentiel locatif de votre bien et recevez une estimation
+personnalisée sans engagement en FCFA, € ou $.&#39;]
+}
+};
+// État STRICTEMENT SÉPARÉ par univers (jamais fusionné)
+const state = {
+activeUniverse: &#39;all&#39;, // &#39;all&#39; | &#39;karite&#39; | &#39;nfc&#39; | &#39;conciergerie&#39;
+conciergerieCurrency: &#39;FCFA&#39;, // &#39;FCFA&#39; | &#39;EUR&#39; | &#39;USD&#39;
+kariteCart: [],
+nfcCart: [],
+conciergerieDossiers: [],
+activeDrawerUniverse: &#39;karite&#39;
+};
+function formatFCFA(val) {
+return `${Math.round(val).toLocaleString(&#39;fr-FR&#39;)} FCFA`;
+}
+
+function formatEUR(val) {
+return `${val.toFixed(2).replace(&#39;.&#39;, &#39;,&#39;)} €`;
+}
+function formatUSD(val) {
+return `$${val.toFixed(2)}`;
+}
+function convertToAllCurrencies(amount, fromCurrency) {
+let eurVal = 0;
+if (fromCurrency === &#39;EUR&#39;) {
+eurVal = amount;
+} else if (fromCurrency === &#39;FCFA&#39;) {
+eurVal = amount / EUR_TO_FCFA;
+} else if (fromCurrency === &#39;USD&#39;) {
+eurVal = amount / EUR_TO_USD;
+}
+return {
+eur: eurVal,
+fcfa: eurVal * EUR_TO_FCFA,
+usd: eurVal * EUR_TO_USD
+};
+}
+function formatPrimaryCurrency(converted, currency) {
+if (currency === &#39;FCFA&#39;) return formatFCFA(converted.fcfa);
+if (currency === &#39;EUR&#39;) return formatEUR(converted.eur);
+return formatUSD(converted.usd);
+}
+function formatSecondaryCurrencies(converted, currency) {
+if (currency === &#39;FCFA&#39;) {
+return `(~${formatEUR(converted.eur)} • ~${formatUSD(converted.usd)})`;
+}
+if (currency === &#39;EUR&#39;) {
+return `(~${formatFCFA(converted.fcfa)} • ~${formatUSD(converted.usd)})`;
+}
+return `(~${formatFCFA(converted.fcfa)} • ~${formatEUR(converted.eur)})`;
+}
+function showToast(msg) {
+const box = document.getElementById(&#39;toast-box&#39;);
+box.textContent = msg;
+box.classList.remove(&#39;hidden&#39;);
+clearTimeout(window.__toastTimer);
+window.__toastTimer = setTimeout(() =&gt; {
+box.classList.add(&#39;hidden&#39;);
+
+}, 2800);
+}
+function scrollToElement(id) {
+const el = document.getElementById(id);
+if (el) el.scrollIntoView({ behavior: &#39;smooth&#39;, block: &#39;start&#39; });
+}
+// Sélection stricte d&#39;un univers (ou affichage des 3 univers dans des blocs séparés)
+function selectUniverse(universe, shouldScroll) {
+state.activeUniverse = universe;
+const secKarite = document.getElementById(&#39;univers-karite&#39;);
+const secNfc = document.getElementById(&#39;univers-nfc&#39;);
+const secConc = document.getElementById(&#39;univers-conciergerie&#39;);
+const modeBadge = document.getElementById(&#39;active-mode-badge&#39;);
+if (universe === &#39;all&#39;) {
+secKarite.classList.remove(&#39;hidden&#39;);
+secNfc.classList.remove(&#39;hidden&#39;);
+secConc.classList.remove(&#39;hidden&#39;);
+modeBadge.textContent = &#39;Mode actif : Les 3 univers sont affichés dans des blocs
+distincts&#39;;
+} else if (universe === &#39;karite&#39;) {
+secKarite.classList.remove(&#39;hidden&#39;);
+secNfc.classList.add(&#39;hidden&#39;);
+secConc.classList.add(&#39;hidden&#39;);
+modeBadge.textContent = &#39;Univers isolé : 01. Beurre de Karité — Les Douceurs de
+Noumouni&#39;;
+if (shouldScroll) scrollToElement(&#39;univers-karite&#39;);
+} else if (universe === &#39;nfc&#39;) {
+secKarite.classList.add(&#39;hidden&#39;);
+secNfc.classList.remove(&#39;hidden&#39;);
+secConc.classList.add(&#39;hidden&#39;);
+modeBadge.textContent = &#39;Univers isolé : 02. Solutions Digitales — Cartes NFC
+(MMFI)&#39;;
+if (shouldScroll) scrollToElement(&#39;univers-nfc&#39;);
+} else if (universe === &#39;conciergerie&#39;) {
+secKarite.classList.add(&#39;hidden&#39;);
+secNfc.classList.add(&#39;hidden&#39;);
+secConc.classList.remove(&#39;hidden&#39;);
+modeBadge.textContent = &#39;Univers isolé : 03. Conciergerie — M&amp;M France Services
+Inter&#39;;
+if (shouldScroll) scrollToElement(&#39;univers-conciergerie&#39;);
+}
+}
+// Modale Informations dédiées
+function openDedicatedInfo(key) {
+
+const info = DEDICATED_INFO_DB[key];
+if (!info) return;
+document.getElementById(&#39;info-modal-universe&#39;).textContent = info.universe;
+document.getElementById(&#39;info-modal-title&#39;).textContent = info.title;
+document.getElementById(&#39;info-modal-price&#39;).textContent = info.price;
+const ul = document.getElementById(&#39;info-modal-points&#39;);
+ul.innerHTML = &#39;&#39;;
+info.points.forEach(pt =&gt; {
+const li = document.createElement(&#39;li&#39;);
+li.textContent = pt;
+ul.appendChild(li);
+});
+const modal = document.getElementById(&#39;info-modal&#39;);
+modal.classList.remove(&#39;hidden&#39;);
+modal.classList.add(&#39;flex&#39;);
+}
+function closeDedicatedInfo() {
+const modal = document.getElementById(&#39;info-modal&#39;);
+modal.classList.add(&#39;hidden&#39;);
+modal.classList.remove(&#39;flex&#39;);
+}
+// Panier dédié Univers 1 : Karité (détail, Fût 25 kg B2B &amp; Fût 190 kg Industriel HT)
+function addKariteToCart(id, name, priceEur) {
+const existing = state.kariteCart.find(item =&gt; item.id === id);
+if (existing) {
+existing.qty += 1;
+} else {
+state.kariteCart.push({ id, name, priceEur, qty: 1 });
+}
+updateAllCounters();
+showToast(`Ajouté au panier Karité : ${name}`);
+}
+function changeKariteQty(id, delta) {
+const item = state.kariteCart.find(i =&gt; i.id === id);
+if (!item) return;
+item.qty += delta;
+if (item.qty &lt;= 0) {
+state.kariteCart = state.kariteCart.filter(i =&gt; i.id !== id);
+}
+updateAllCounters();
+renderUniverseDrawer();
+}
+// Panier dédié Univers 2 : Cartes NFC
+function addNfcToCart(id, name, priceEur) {
+
+const existing = state.nfcCart.find(item =&gt; item.id === id);
+if (existing) {
+existing.qty += 1;
+} else {
+state.nfcCart.push({ id, name, priceEur, qty: 1 });
+}
+updateAllCounters();
+showToast(`Ajouté au panier NFC : ${name}`);
+}
+function changeNfcQty(id, delta) {
+const item = state.nfcCart.find(i =&gt; i.id === id);
+if (!item) return;
+item.qty += delta;
+if (item.qty &lt;= 0) {
+state.nfcCart = state.nfcCart.filter(i =&gt; i.id !== id);
+}
+updateAllCounters();
+renderUniverseDrawer();
+}
+// Dossier dédié Univers 3 : Conciergerie
+function selectConciergerieFormula(formulaKey) {
+const curr = state.conciergerieCurrency;
+const r = CONCIERGERIE_RATES_BY_CURRENCY[curr] ||
+CONCIERGERIE_RATES_BY_CURRENCY.FCFA;
+const selectEl = document.getElementById(&#39;conc-formula&#39;);
+if (formulaKey === &#39;essentielle&#39;) {
+selectEl.value = `Formule Essentielle (${r.essentielle} %)`;
+} else if (formulaKey === &#39;confort&#39;) {
+selectEl.value = `Formule Confort ⭐ (${r.confort} %)`;
+} else if (formulaKey === &#39;premium&#39;) {
+selectEl.value = `Formule Premium (${r.premium} %)`;
+}
+scrollToElement(&#39;conc-owner&#39;);
+showToast(`${selectEl.value} (${r.zoneLabel}) sélectionnée pour votre étude logement.`);
+}
+function handleConciergerieStudySubmit(event) {
+event.preventDefault();
+const owner = document.getElementById(&#39;conc-owner&#39;).value.trim();
+const residence = document.getElementById(&#39;conc-residence&#39;).value;
+const city = document.getElementById(&#39;conc-city&#39;).value.trim();
+const formula = document.getElementById(&#39;conc-formula&#39;).value;
+const notes = document.getElementById(&#39;conc-notes&#39;).value.trim();
+state.conciergerieDossiers.push({
+
+id: &#39;DOSS-&#39; + Date.now().toString().slice(-5),
+owner,
+residence,
+city,
+formula,
+notes
+});
+updateAllCounters();
+const feedback = document.getElementById(&#39;conc-feedback&#39;);
+feedback.textContent = `Étude enregistrée dans le dossier Conciergerie pour ${owner}
+(${city} • ${residence}) — ${formula}.`;
+feedback.classList.remove(&#39;hidden&#39;);
+showToast(&#39;Demande d’étude gratuite ajoutée au dossier Conciergerie.&#39;);
+event.target.reset();
+syncConciergerieZoneLabels();
+}
+function updateAllCounters() {
+const kCount = state.kariteCart.reduce((acc, i) =&gt; acc + i.qty, 0);
+const nCount = state.nfcCart.reduce((acc, i) =&gt; acc + i.qty, 0);
+const cCount = state.conciergerieDossiers.length;
+document.getElementById(&#39;count-karite-cart&#39;).textContent = kCount;
+document.getElementById(&#39;count-nfc-cart&#39;).textContent = nCount;
+document.getElementById(&#39;count-conciergerie-dossier&#39;).textContent = cCount;
+document.querySelectorAll(&#39;.karite-count-inline&#39;).forEach(el =&gt; { el.textContent = kCount;
+});
+document.querySelectorAll(&#39;.nfc-count-inline&#39;).forEach(el =&gt; { el.textContent = nCount; });
+document.querySelectorAll(&#39;.conciergerie-count-inline&#39;).forEach(el =&gt; { el.textContent =
+cCount; });
+}
+function openUniverseDrawer(universe) {
+state.activeDrawerUniverse = universe;
+renderUniverseDrawer();
+const drawer = document.getElementById(&#39;universe-drawer&#39;);
+drawer.classList.remove(&#39;hidden&#39;);
+drawer.classList.add(&#39;flex&#39;);
+}
+function closeUniverseDrawer() {
+const drawer = document.getElementById(&#39;universe-drawer&#39;);
+drawer.classList.add(&#39;hidden&#39;);
+drawer.classList.remove(&#39;flex&#39;);
+}
+
+function renderUniverseDrawer() {
+const u = state.activeDrawerUniverse;
+const kicker = document.getElementById(&#39;drawer-kicker&#39;);
+const title = document.getElementById(&#39;drawer-title&#39;);
+const body = document.getElementById(&#39;drawer-body&#39;);
+const footer = document.getElementById(&#39;drawer-footer&#39;);
+body.innerHTML = &#39;&#39;;
+footer.innerHTML = &#39;&#39;;
+if (u === &#39;karite&#39;) {
+kicker.textContent = &#39;Univers 01 • Exclusivement Les Douceurs de Noumouni&#39;;
+title.textContent = &#39;Panier Beurre de Karité&#39;;
+if (state.kariteCart.length === 0) {
+body.innerHTML = &#39;&lt;p class=&quot;text-brunMoyen&quot;&gt;Votre panier Beurre de Karité est vide.
+Ce panier contient uniquement les formats Les Douceurs de Noumouni (détail, Fût 25 kg
+B2B et Fût 190 kg Industriel HT).&lt;/p&gt;&#39;;
+} else {
+let totalEur = 0;
+state.kariteCart.forEach(item =&gt; {
+totalEur += item.priceEur * item.qty;
+const conv = convertToAllCurrencies(item.priceEur * item.qty, &#39;EUR&#39;);
+const row = document.createElement(&#39;div&#39;);
+row.className = &#39;p-3.5 rounded-xl bg-white border border-sableFonce flex items-
+center justify-between gap-2&#39;;
+row.innerHTML = `
+&lt;div&gt;
+&lt;div class=&quot;font-bold text-brunProfond text-xs sm:text-sm&quot;&gt;${item.name}&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;${formatEUR(item.priceEur * item.qty)} •
+~${formatFCFA(conv.fcfa)} • ~${formatUSD(conv.usd)}&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center gap-1.5&quot;&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;changeKariteQty(&#39;${item.id}&#39;, -1)&quot; class=&quot;w-7 h-7
+rounded-lg bg-sable font-bold cursor-pointer&quot;&gt;-&lt;/button&gt;
+&lt;span class=&quot;px-2 font-bold text-xs&quot;&gt;${item.qty}&lt;/span&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;changeKariteQty(&#39;${item.id}&#39;, 1)&quot; class=&quot;w-7 h-7
+rounded-lg bg-sable font-bold cursor-pointer&quot;&gt;+&lt;/button&gt;
+&lt;/div&gt;
+`;
+body.appendChild(row);
+});
+const totalConv = convertToAllCurrencies(totalEur, &#39;EUR&#39;);
+footer.innerHTML = `
+&lt;div class=&quot;flex justify-between font-bold text-brunProfond&quot;&gt;
+&lt;span&gt;Total Karité :&lt;/span&gt;
+&lt;span&gt;${formatEUR(totalEur)} (~${formatFCFA(totalConv.fcfa)} •
+~${formatUSD(totalConv.usd)})&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;button type=&quot;button&quot;
+onclick=&quot;state.kariteCart=[];updateAllCounters();renderUniverseDrawer();showToast(&#39;Comm
+ande / devis Les Douceurs de Noumouni enregistré (démo).&#39;);&quot; class=&quot;w-full py-2.5 rounded-
+xl bg-vertOlive text-creme font-bold text-xs cursor-pointer&quot;&gt;
+Valider le panier Beurre de Karité
+&lt;/button&gt;
+`;
+}
+} else if (u === &#39;nfc&#39;) {
+kicker.textContent = &#39;Univers 02 • Exclusivement Solutions Digitales NFC (MMFI)&#39;;
+title.textContent = &#39;Panier Cartes NFC&#39;;
+if (state.nfcCart.length === 0) {
+body.innerHTML = &#39;&lt;p class=&quot;text-brunMoyen&quot;&gt;Votre panier Cartes NFC est vide. Ce
+panier contient uniquement les cartes PVC, Bois, Acier Argenté et Acier Doré.&lt;/p&gt;&#39;;
+} else {
+let totalEur = 0;
+state.nfcCart.forEach(item =&gt; {
+totalEur += item.priceEur * item.qty;
+const conv = convertToAllCurrencies(item.priceEur * item.qty, &#39;EUR&#39;);
+const row = document.createElement(&#39;div&#39;);
+row.className = &#39;p-3.5 rounded-xl bg-white border border-sableFonce flex items-
+center justify-between gap-2&#39;;
+row.innerHTML = `
+&lt;div&gt;
+&lt;div class=&quot;font-bold text-brunProfond text-xs sm:text-sm&quot;&gt;${item.name}&lt;/div&gt;
+&lt;div class=&quot;text-xs text-brunMoyen&quot;&gt;${formatEUR(item.priceEur * item.qty)} •
+~${formatFCFA(conv.fcfa)} • ~${formatUSD(conv.usd)}&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center gap-1.5&quot;&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;changeNfcQty(&#39;${item.id}&#39;, -1)&quot; class=&quot;w-7 h-7
+rounded-lg bg-sable font-bold cursor-pointer&quot;&gt;-&lt;/button&gt;
+&lt;span class=&quot;px-2 font-bold text-xs&quot;&gt;${item.qty}&lt;/span&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;changeNfcQty(&#39;${item.id}&#39;, 1)&quot; class=&quot;w-7 h-7
+rounded-lg bg-sable font-bold cursor-pointer&quot;&gt;+&lt;/button&gt;
+&lt;/div&gt;
+`;
+body.appendChild(row);
+});
+const totalConv = convertToAllCurrencies(totalEur, &#39;EUR&#39;);
+footer.innerHTML = `
+&lt;div class=&quot;flex justify-between font-bold text-brunProfond&quot;&gt;
+&lt;span&gt;Total Cartes NFC :&lt;/span&gt;
+&lt;span&gt;${formatEUR(totalEur)} (~${formatFCFA(totalConv.fcfa)} •
+~${formatUSD(totalConv.usd)})&lt;/span&gt;
+&lt;/div&gt;
+&lt;button type=&quot;button&quot;
+onclick=&quot;state.nfcCart=[];updateAllCounters();renderUniverseDrawer();showToast(&#39;Comman
+
+de Cartes NFC enregistrée (démo).&#39;);&quot; class=&quot;w-full py-2.5 rounded-xl bg-violetPrune text-
+creme font-bold text-xs cursor-pointer&quot;&gt;
+Valider le panier Cartes NFC
+&lt;/button&gt;
+`;
+}
+} else {
+kicker.textContent = &#39;Univers 03 • Exclusivement Conciergerie MMFI (FCFA, € &amp; $)&#39;;
+title.textContent = &#39;Dossier Conciergerie&#39;;
+if (state.conciergerieDossiers.length === 0) {
+body.innerHTML = &#39;&lt;p class=&quot;text-brunMoyen&quot;&gt;Aucune étude de logement
+enregistrée pour le moment. Remplissez le formulaire d’étude gratuite dans la section
+Conciergerie.&lt;/p&gt;&#39;;
+} else {
+state.conciergerieDossiers.forEach(d =&gt; {
+const card = document.createElement(&#39;div&#39;);
+card.className = &#39;p-3.5 rounded-xl bg-white border border-sableFonce space-y-1
+text-xs&#39;;
+card.innerHTML = `
+&lt;div class=&quot;font-bold text-brunProfond&quot;&gt;${d.id} • ${d.owner} (${d.city})&lt;/div&gt;
+&lt;div class=&quot;text-brunMoyen&quot;&gt;Zone / Devise :
+&lt;strong&gt;${d.residence}&lt;/strong&gt;&lt;/div&gt;
+&lt;div class=&quot;text-violetPrune font-semibold&quot;&gt;${d.formula}&lt;/div&gt;
+${d.notes ? `&lt;div class=&quot;text-brunMoyen italic&quot;&gt;${d.notes}&lt;/div&gt;` : &#39;&#39;}
+`;
+body.appendChild(card);
+});
+}
+}
+}
+function syncConciergerieZoneLabels() {
+const curr = state.conciergerieCurrency;
+const r = CONCIERGERIE_RATES_BY_CURRENCY[curr] ||
+CONCIERGERIE_RATES_BY_CURRENCY.FCFA;
+document.getElementById(&#39;rate-label-essentielle&#39;).textContent =
+`${r.essentielle} % des revenus locatifs encaissés (${r.zoneLabel})`;
+document.getElementById(&#39;rate-label-confort&#39;).textContent =
+`${r.confort} % des revenus locatifs encaissés (${r.zoneLabel})`;
+document.getElementById(&#39;rate-label-premium&#39;).textContent =
+`${r.premium} % des revenus locatifs encaissés (${r.zoneLabel})`;
+document.getElementById(&#39;opt-formula-essentielle&#39;).value = `Formule Essentielle
+(${r.essentielle} %)`;
+document.getElementById(&#39;opt-formula-essentielle&#39;).textContent = `Formule Essentielle
+(${r.essentielle} %)`;
+
+document.getElementById(&#39;opt-formula-confort&#39;).value = `Formule Confort ⭐ (${r.confort} %)`;
+document.getElementById(&#39;opt-formula-confort&#39;).textContent = `Formule Confort ⭐ (${r.confort}
+%)`;
+document.getElementById(&#39;opt-formula-premium&#39;).value = `Formule Premium
+(${r.premium} %)`;
+document.getElementById(&#39;opt-formula-premium&#39;).textContent = `Formule Premium
+(${r.premium} %)`;
+}
+function setConciergerieCurrency(currency) {
+state.conciergerieCurrency = currency;
+const btnFcfa = document.getElementById(&#39;curr-btn-fcfa&#39;);
+const btnEur = document.getElementById(&#39;curr-btn-eur&#39;);
+const btnUsd = document.getElementById(&#39;curr-btn-usd&#39;);
+const activeCls = &#39;px-3 py-1.5 rounded-xl text-xs font-semibold bg-violetPrune text-creme
+cursor-pointer&#39;;
+const inactiveCls = &#39;px-3 py-1.5 rounded-xl text-xs font-semibold bg-sable text-
+brunProfond border border-sableFonce cursor-pointer&#39;;
+btnFcfa.className = currency === &#39;FCFA&#39; ? activeCls : inactiveCls;
+btnEur.className = currency === &#39;EUR&#39; ? activeCls : inactiveCls;
+btnUsd.className = currency === &#39;USD&#39; ? activeCls : inactiveCls;
+const label = document.getElementById(&#39;rent-input-label&#39;);
+const input = document.getElementById(&#39;rent-input-amount&#39;);
+if (currency === &#39;FCFA&#39;) {
+label.textContent = &#39;Revenus locatifs mensuels estimés (FCFA — Afrique &amp; Côte
+d’Ivoire)&#39;;
+input.step = &#39;10000&#39;;
+input.value = &#39;500000&#39;;
+} else if (currency === &#39;EUR&#39;) {
+label.textContent = &#39;Revenus locatifs mensuels estimés (€ — Europe &amp; France)&#39;;
+input.step = &#39;50&#39;;
+input.value = (500000 / EUR_TO_FCFA).toFixed(2);
+} else {
+label.textContent = &#39;Revenus locatifs mensuels estimés ($ — Pays du Golfe &amp;
+International)&#39;;
+input.step = &#39;50&#39;;
+input.value = ((500000 / EUR_TO_FCFA) * EUR_TO_USD).toFixed(2);
+}
+syncConciergerieZoneLabels();
+updateRentCalculator();
+}
+
+function updateRentCalculator() {
+const curr = state.conciergerieCurrency;
+const r = CONCIERGERIE_RATES_BY_CURRENCY[curr] ||
+CONCIERGERIE_RATES_BY_CURRENCY.FCFA;
+const amount = Math.max(0, parseFloat(document.getElementById(&#39;rent-input-
+amount&#39;).value) || 0);
+const baseConverted = convertToAllCurrencies(amount, curr);
+document.getElementById(&#39;calc-base-rent&#39;).textContent =
+formatPrimaryCurrency(baseConverted, curr);
+document.getElementById(&#39;calc-conversions-line&#39;).textContent =
+`Équivalents : ${formatFCFA(baseConverted.fcfa)} • ${formatEUR(baseConverted.eur)}
+• ${formatUSD(baseConverted.usd)} (Golfe &amp; Int)`;
+const tiers = [
+{ key: &#39;essentielle&#39;, name: &#39;Formule Essentielle&#39;, rate: r.essentielle },
+{ key: &#39;confort&#39;, name: &#39;Formule Confort&#39;, rate: r.confort },
+{ key: &#39;premium&#39;, name: &#39;Formule Premium&#39;, rate: r.premium }
+];
+tiers.forEach(t =&gt; {
+const feeInActive = amount * (t.rate / 100);
+const feeConverted = convertToAllCurrencies(feeInActive, curr);
+document.getElementById(`calc-label-${t.key}`).textContent = `- ${t.name} (${t.rate} %)
+:`;
+document.getElementById(`calc-fee-${t.key}`).textContent =
+formatPrimaryCurrency(feeConverted, curr);
+document.getElementById(`calc-sub-${t.key}`).textContent =
+formatSecondaryCurrencies(feeConverted, curr);
+});
+}
+// Initialisation au chargement de la page
+document.getElementById(&#39;current-year&#39;).textContent = new Date().getFullYear();
+syncConciergerieZoneLabels();
+updateRentCalculator();
+updateAllCounters();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
